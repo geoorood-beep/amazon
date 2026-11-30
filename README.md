@@ -25,3 +25,8 @@
 
 - Grok：[`amazon-ads-agents/GROK.md`](amazon-ads-agents/GROK.md)
 - 其他 AI：[`amazon-ads-agents/AGENTS.md`](amazon-ads-agents/AGENTS.md)
+
+## 发货流程
+
+- [创建货件/发货](fba-shipping/创建货件-发货.md)：读取发货计划，比较一个或两个 STA 的入库配置费，使用领星原厂包装创建货件，再到紫鸟按产品及货件分别保存标签；日期文件夹不存在时自行新建。
+- AI 入口：[AGENTS.md](AGENTS.md)。
