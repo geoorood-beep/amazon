@@ -1,0 +1,519 @@
+{
+  "site": "US",
+  "currency": "USD",
+  "read_date_beijing": "2026-12-14",
+  "ad_analysis_pacific": [
+    "2026-12-06",
+    "2026-12-12"
+  ],
+  "price_chart_date_pacific": "2026-12-12",
+  "notes": "标价来自对比页，优惠为曲线采样日。仅把单件可见券计入单件可比价，不推断优惠叠加或今天仍可领。占比和投放活动均来自西柚估算。近30天订单仅保留明确的数量档。未观测或未核实的字段为 null。",
+  "comparisons": [
+    "https://www.xydc.com/detail/asin_compare/look_up/US/B0HK7S7TYM,B0GZK62Q31,B0H2XVYCLK,B0G52BXW5H,B0H51WSH6W,B0FH33SX4J,B0FKBCNBKZ,B0HJ8GTC7C,B0DS2N3T3X,B0H1W8Z6CY,B0DXPTTKW2",
+    "https://www.xydc.com/detail/asin_compare/look_up/US/B0HK7S7TYM,B0FPFZ7XFJ,B0DNQ7FGF2,B0H4RT4TBJ,B0H4S31S53,B0HLJNCMYG,B0GYJDWDKZ,B0HP94C3LZ,B0H94T6RC2,B0GX5X4BNF,B0HNNWT13V,B0FN8D8JMK",
+    "https://www.xydc.com/detail/asin_compare/look_up/US/B0HK7S7TYM,B0D5B6RLYY,B0GYJFD1F8,B0FDKTYC1V,B0G8HWW73N,B0HNNWT13V,B0G52BXW5H,B0HJ8GTC7C,B0FH33SX4J,B0DS2N3T3X"
+  ],
+  "products": [
+    {
+      "brand": "Invengo",
+      "asin": "B0HNNWT13V",
+      "liters": 8,
+      "type": "无线",
+      "display_price": 79.99,
+      "reference_price": null,
+      "offer": "Coupon 减 20",
+      "single_price": 59.99,
+      "rating": 4.7,
+      "reviews": 87,
+      "xy_7d_traffic": 74059,
+      "xy_7d_ad_traffic": 20489,
+      "xy_ad_share_pct": 28,
+      "xy_child_ad_terms": 363,
+      "xy_30d_order_badge": "500+",
+      "xy_inferred_campaigns": {
+        "SP": 8,
+        "SB": 2,
+        "SBV": 1
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "selene dog water fountain",
+          "share_pct": 15.77
+        },
+        {
+          "term": "dog water fountain",
+          "share_pct": 14.03
+        },
+        {
+          "term": "dog water fountain stainless steel",
+          "share_pct": 3.84
+        }
+      ],
+      "history": "11-29 Deal 56.98，划线 79.99",
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0HNNWT13V"
+    },
+    {
+      "brand": "Vacqueen",
+      "asin": "B0G52BXW5H",
+      "liters": 10,
+      "type": "无线",
+      "display_price": 61.35,
+      "reference_price": 64.59,
+      "offer": "普通价",
+      "single_price": 61.35,
+      "rating": 3.9,
+      "reviews": 174,
+      "xy_7d_traffic": 20375,
+      "xy_7d_ad_traffic": 7106,
+      "xy_ad_share_pct": 35,
+      "xy_child_ad_terms": 134,
+      "xy_30d_order_badge": "200+",
+      "xy_inferred_campaigns": {
+        "SP": 14,
+        "SB": 0,
+        "SBV": 1
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "dog water fountain",
+          "share_pct": 28.55
+        },
+        {
+          "term": "vewo 11l large dog water fountain",
+          "share_pct": 14.28
+        },
+        {
+          "term": "dog bowls",
+          "share_pct": 12.22
+        }
+      ],
+      "history": "11-27 Deal 54.90，划线 64.59",
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0G52BXW5H"
+    },
+    {
+      "brand": "PartsBling",
+      "asin": "B0HJ8GTC7C",
+      "liters": 14,
+      "type": "无线",
+      "display_price": 59.99,
+      "reference_price": 79.99,
+      "offer": "普通价",
+      "single_price": 59.99,
+      "rating": 4.3,
+      "reviews": 34,
+      "xy_7d_traffic": 22108,
+      "xy_7d_ad_traffic": 10637,
+      "xy_ad_share_pct": 48,
+      "xy_child_ad_terms": 106,
+      "xy_30d_order_badge": "300+",
+      "xy_inferred_campaigns": {
+        "SP": 7,
+        "SB": 0,
+        "SBV": 0
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "dog water fountain",
+          "share_pct": 51.67
+        },
+        {
+          "term": "selene dog water fountain",
+          "share_pct": 7.65
+        },
+        {
+          "term": "stainless steel dog water fountain",
+          "share_pct": 5.91
+        }
+      ],
+      "history": "11-27 价格 63.99，划线 79.99",
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0HJ8GTC7C"
+    },
+    {
+      "brand": "FEELNEEDY",
+      "asin": "B0FH33SX4J",
+      "liters": 8,
+      "type": "无线，约7L水箱加1L水盘",
+      "display_price": 45.64,
+      "reference_price": 54.99,
+      "offer": "Deal，买2件另有5%促销提示",
+      "single_price": 45.64,
+      "rating": 4.1,
+      "reviews": 2511,
+      "xy_7d_traffic": 83887,
+      "xy_7d_ad_traffic": 37729,
+      "xy_ad_share_pct": 45,
+      "xy_child_ad_terms": 411,
+      "xy_30d_order_badge": "1000+",
+      "xy_inferred_campaigns": {
+        "SP": 6,
+        "SB": 0,
+        "SBV": 1
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "dog water fountain",
+          "share_pct": 32
+        },
+        {
+          "term": "selene dog water fountain",
+          "share_pct": 13.11
+        },
+        {
+          "term": "pet water fountain",
+          "share_pct": 5.17
+        }
+      ],
+      "history": "11-27 Deal 43.99，划线 54.99",
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0FH33SX4J"
+    },
+    {
+      "brand": "Cityflee",
+      "asin": "B0FKBCNBKZ",
+      "liters": 12,
+      "type": "无线",
+      "display_price": 52.97,
+      "reference_price": 69.48,
+      "offer": "普通价",
+      "single_price": 52.97,
+      "rating": 3.7,
+      "reviews": 199,
+      "xy_7d_traffic": 188,
+      "xy_7d_ad_traffic": 0,
+      "xy_ad_share_pct": 0,
+      "xy_child_ad_terms": 0,
+      "xy_30d_order_badge": null,
+      "xy_inferred_campaigns": null,
+      "xy_parent_ad_terms_top3": null,
+      "history": null,
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0FKBCNBKZ"
+    },
+    {
+      "brand": "Aloxina",
+      "asin": "B0H51WSH6W",
+      "liters": 10,
+      "type": "无线",
+      "display_price": 49.99,
+      "reference_price": 69.99,
+      "offer": "普通价",
+      "single_price": 49.99,
+      "rating": 2.8,
+      "reviews": 18,
+      "xy_7d_traffic": 105,
+      "xy_7d_ad_traffic": 0,
+      "xy_ad_share_pct": 0,
+      "xy_child_ad_terms": 0,
+      "xy_30d_order_badge": null,
+      "xy_inferred_campaigns": null,
+      "xy_parent_ad_terms_top3": null,
+      "history": null,
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0H51WSH6W"
+    },
+    {
+      "brand": "Linvivon",
+      "asin": "B0H2XVYCLK",
+      "liters": 10,
+      "type": "无线",
+      "display_price": 79.99,
+      "reference_price": null,
+      "offer": "只有概况标价，图表当日缺价格",
+      "single_price": null,
+      "rating": 4.2,
+      "reviews": 114,
+      "xy_7d_traffic": 0,
+      "xy_7d_ad_traffic": 0,
+      "xy_ad_share_pct": null,
+      "xy_child_ad_terms": 0,
+      "xy_30d_order_badge": null,
+      "xy_inferred_campaigns": null,
+      "xy_parent_ad_terms_top3": null,
+      "history": null,
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0H2XVYCLK"
+    },
+    {
+      "brand": "oneisall",
+      "asin": "B0DS2N3T3X",
+      "liters": 10,
+      "type": "插电，双滤芯",
+      "display_price": 55.98,
+      "reference_price": 69.99,
+      "offer": "Deal",
+      "single_price": 55.98,
+      "rating": 4.2,
+      "reviews": 1083,
+      "xy_7d_traffic": 113537,
+      "xy_7d_ad_traffic": 30498,
+      "xy_ad_share_pct": 27,
+      "xy_child_ad_terms": 174,
+      "xy_30d_order_badge": "1000+",
+      "xy_inferred_campaigns": {
+        "SP": 8,
+        "SB": 3,
+        "SBV": 1
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "dog water fountain",
+          "share_pct": 53.39
+        },
+        {
+          "term": "dog fountain water bowl",
+          "share_pct": 4.62
+        },
+        {
+          "term": "oneisall water fountain",
+          "share_pct": 3.81
+        }
+      ],
+      "history": null,
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0DS2N3T3X"
+    },
+    {
+      "brand": "HINTON",
+      "asin": "B0H1W8Z6CY",
+      "liters": 12,
+      "type": "插电",
+      "display_price": 44.64,
+      "reference_price": 65.99,
+      "offer": "普通价与 Prime 同价",
+      "single_price": 44.64,
+      "rating": 4.1,
+      "reviews": 179,
+      "xy_7d_traffic": 15545,
+      "xy_7d_ad_traffic": 3680,
+      "xy_ad_share_pct": 24,
+      "xy_child_ad_terms": 96,
+      "xy_30d_order_badge": "600+",
+      "xy_inferred_campaigns": {
+        "SP": 6,
+        "SB": 0,
+        "SBV": 0
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "dog water fountain",
+          "share_pct": 25.43
+        },
+        {
+          "term": "vewo 11l large dog water fountain",
+          "share_pct": 14.67
+        },
+        {
+          "term": "selene dog water fountain",
+          "share_pct": 10.46
+        }
+      ],
+      "history": null,
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0H1W8Z6CY"
+    },
+    {
+      "brand": "SIBAYS",
+      "asin": "B0DXPTTKW2",
+      "liters": 15,
+      "type": "插电，钢制饮水面",
+      "display_price": 60.99,
+      "reference_price": null,
+      "offer": "买2件有5%促销提示",
+      "single_price": 60.99,
+      "rating": 4.3,
+      "reviews": 947,
+      "xy_7d_traffic": 214179,
+      "xy_7d_ad_traffic": 4255,
+      "xy_ad_share_pct": 2,
+      "xy_child_ad_terms": 96,
+      "xy_30d_order_badge": "4000+",
+      "xy_inferred_campaigns": {
+        "SP": 22,
+        "SB": 1,
+        "SBV": 2
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "dog water fountain",
+          "share_pct": 25.85
+        },
+        {
+          "term": "vewo dog water fountain",
+          "share_pct": 19.67
+        },
+        {
+          "term": "vewo 11l large dog water fountain",
+          "share_pct": 16.19
+        }
+      ],
+      "history": null,
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0DXPTTKW2"
+    },
+    {
+      "brand": "SOVELIVEE",
+      "asin": "B0GX5X4BNF",
+      "liters": 17,
+      "type": "有电源适配器，电池待核",
+      "display_price": 64.99,
+      "reference_price": null,
+      "offer": "Coupon 15%",
+      "single_price": 55.24,
+      "rating": 4.3,
+      "reviews": 179,
+      "xy_7d_traffic": 67285,
+      "xy_7d_ad_traffic": 28176,
+      "xy_ad_share_pct": 42,
+      "xy_child_ad_terms": 297,
+      "xy_30d_order_badge": "1000+",
+      "xy_inferred_campaigns": {
+        "SP": 17,
+        "SB": 2,
+        "SBV": 3
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "selene dog water fountain",
+          "share_pct": 20.31
+        },
+        {
+          "term": "dog water fountain",
+          "share_pct": 16.48
+        },
+        {
+          "term": "vewo 11l large dog water fountain",
+          "share_pct": 9.66
+        }
+      ],
+      "history": null,
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0GX5X4BNF"
+    },
+    {
+      "brand": "MUBBI",
+      "asin": "B0H94T6RC2",
+      "liters": 14,
+      "type": "插电，钢碗+ABS",
+      "display_price": 59.99,
+      "reference_price": 69.99,
+      "offer": "Deal",
+      "single_price": 59.99,
+      "rating": 4.4,
+      "reviews": 94,
+      "xy_7d_traffic": 126748,
+      "xy_7d_ad_traffic": 15791,
+      "xy_ad_share_pct": 12,
+      "xy_child_ad_terms": 236,
+      "xy_30d_order_badge": "1000+",
+      "xy_inferred_campaigns": {
+        "SP": 10,
+        "SB": 0,
+        "SBV": 0
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "dog water fountain",
+          "share_pct": 19.08
+        },
+        {
+          "term": "dog fountain water bowl",
+          "share_pct": 9.82
+        },
+        {
+          "term": "vewo dog water fountain",
+          "share_pct": 7.43
+        }
+      ],
+      "history": null,
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0H94T6RC2"
+    },
+    {
+      "brand": "VEWO",
+      "asin": "B0HP94C3LZ",
+      "liters": 11,
+      "type": "仅确认钢碗，电源待核",
+      "display_price": 109.99,
+      "reference_price": null,
+      "offer": "普通价",
+      "single_price": 109.99,
+      "rating": 4.6,
+      "reviews": 27,
+      "xy_7d_traffic": 129096,
+      "xy_7d_ad_traffic": 14334,
+      "xy_ad_share_pct": 11,
+      "xy_child_ad_terms": 247,
+      "xy_30d_order_badge": null,
+      "xy_inferred_campaigns": {
+        "SP": 10,
+        "SB": 1,
+        "SBV": 0
+      },
+      "xy_parent_ad_terms_top3": [
+        {
+          "term": "vewo 11l large dog water fountain",
+          "share_pct": 32.75
+        },
+        {
+          "term": "vewo dog water fountain",
+          "share_pct": 29.77
+        },
+        {
+          "term": "vewo",
+          "share_pct": 17.42
+        }
+      ],
+      "history": null,
+      "source": "https://www.xydc.com/detail/asin/look_up/US/B0HP94C3LZ"
+    }
+  ],
+  "own_xy_summary": {
+    "asin": "B0HK7S7TYM",
+    "display_price": 79.99,
+    "xy_7d_traffic": 1,
+    "xy_7d_ad_traffic": 0,
+    "xy_child_ad_terms": 0,
+    "coupon": null
+  },
+  "exclusions": [
+    [
+      "B0GZK62Q31",
+      "自有品牌对照"
+    ],
+    [
+      "B0G8HWW73N",
+      "知识库历史链接"
+    ],
+    [
+      "B0FPFZ7XFJ",
+      "108 oz"
+    ],
+    [
+      "B0DNQ7FGF2",
+      "7L"
+    ],
+    [
+      "B0H4RT4TBJ",
+      "7L"
+    ],
+    [
+      "B0H4S31S53",
+      "4L"
+    ],
+    [
+      "B0HLJNCMYG",
+      "4L"
+    ],
+    [
+      "B0GYJDWDKZ",
+      "只确认 ABS"
+    ],
+    [
+      "B0FN8D8JMK",
+      "3.2L"
+    ],
+    [
+      "B0D5B6RLYY",
+      "7L"
+    ],
+    [
+      "B0GYJFD1F8",
+      "钢材待核"
+    ],
+    [
+      "B0FDKTYC1V",
+      "猫用，容量待核"
+    ]
+  ]
+}
