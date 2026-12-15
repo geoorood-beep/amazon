@@ -1,0 +1,226 @@
+{
+  "source": "西柚周一扫描",
+  "source_file": "../baseline-20261214/xiyou-terms.json",
+  "marketplace": "US",
+  "currency": "USD",
+  "read_date_beijing": "2026-12-14",
+  "sample": "主对比页前150个词中的19个代表词。品牌列数字表示可见SP位置，横线为未见，SB/SBV为额外标签。",
+  "search_volume_period_pacific": null,
+  "position_observation_period_pacific": null,
+  "competitor_actual_bids": null,
+  "notes": [
+    "页面周搜索量和广告位置未记录独立起止日。只对应周一快照，不能指定为本品统计周。",
+    "建议竞价和区间按关键词展示。各品牌列保留所见广告位置和类型，未采到的品牌不外推。"
+  ],
+  "terms": [
+    {
+      "term": "dog water fountain",
+      "weekly_search_volume": 33466,
+      "suggested_usd": 1.87,
+      "low_usd": 1.43,
+      "high_usd": 2.28,
+      "Vacqueen": "3",
+      "FEELNEEDY": "10SBV",
+      "PartsBling": "13",
+      "oneisall": "5SBSBV"
+    },
+    {
+      "term": "selene dog water fountain",
+      "weekly_search_volume": 15592,
+      "suggested_usd": 1.62,
+      "low_usd": 1.17,
+      "high_usd": 2.08,
+      "Vacqueen": "13",
+      "FEELNEEDY": "4SBV",
+      "PartsBling": "15",
+      "oneisall": "13SB"
+    },
+    {
+      "term": "dog water bowl",
+      "weekly_search_volume": 12741,
+      "suggested_usd": 1.55,
+      "low_usd": 1.17,
+      "high_usd": 1.92,
+      "Vacqueen": "17SBV",
+      "FEELNEEDY": "12",
+      "PartsBling": "-",
+      "oneisall": "-"
+    },
+    {
+      "term": "dog fountain water bowl",
+      "weekly_search_volume": 4924,
+      "suggested_usd": 1.86,
+      "low_usd": 1.39,
+      "high_usd": 2.32,
+      "Vacqueen": "3SBV",
+      "FEELNEEDY": "6",
+      "PartsBling": "14",
+      "oneisall": "9SBSBV"
+    },
+    {
+      "term": "pet water fountain",
+      "weekly_search_volume": 11861,
+      "suggested_usd": 1.91,
+      "low_usd": 1.4,
+      "high_usd": 2.31,
+      "Vacqueen": "2",
+      "FEELNEEDY": "17",
+      "PartsBling": "-",
+      "oneisall": "9SB"
+    },
+    {
+      "term": "vewo dog water fountain",
+      "weekly_search_volume": 7029,
+      "suggested_usd": 1.93,
+      "low_usd": 1.53,
+      "high_usd": 2.46,
+      "Vacqueen": "15",
+      "FEELNEEDY": "11",
+      "PartsBling": "-",
+      "oneisall": "15SB"
+    },
+    {
+      "term": "dog water fountain stainless steel",
+      "weekly_search_volume": 3257,
+      "suggested_usd": 1.83,
+      "low_usd": 1.38,
+      "high_usd": 2.21,
+      "Vacqueen": "3SBV",
+      "FEELNEEDY": "8SBV",
+      "PartsBling": "17",
+      "oneisall": "6SBSBV"
+    },
+    {
+      "term": "water fountain for dogs inside",
+      "weekly_search_volume": 5305,
+      "suggested_usd": 1.79,
+      "low_usd": 1.39,
+      "high_usd": 2.26,
+      "Vacqueen": "12",
+      "FEELNEEDY": "7",
+      "PartsBling": "15",
+      "oneisall": "1SBSBV"
+    },
+    {
+      "term": "stainless steel dog water fountain",
+      "weekly_search_volume": 2477,
+      "suggested_usd": 1.92,
+      "low_usd": 1.37,
+      "high_usd": 2.49,
+      "Vacqueen": "3",
+      "FEELNEEDY": "10SBV",
+      "PartsBling": "13",
+      "oneisall": "13SBSBV"
+    },
+    {
+      "term": "large dog water fountain",
+      "weekly_search_volume": 1476,
+      "suggested_usd": 1.86,
+      "low_usd": 1.39,
+      "high_usd": 2.28,
+      "Vacqueen": "10",
+      "FEELNEEDY": "-",
+      "PartsBling": "4",
+      "oneisall": "12SB"
+    },
+    {
+      "term": "dog water fountain for large dogs",
+      "weekly_search_volume": 590,
+      "suggested_usd": 1.74,
+      "low_usd": 1.34,
+      "high_usd": 2.19,
+      "Vacqueen": "10",
+      "FEELNEEDY": "-",
+      "PartsBling": "10",
+      "oneisall": "-SBSBV"
+    },
+    {
+      "term": "cordless dog water fountain",
+      "weekly_search_volume": 487,
+      "suggested_usd": 1.86,
+      "low_usd": 1.3,
+      "high_usd": 2.37,
+      "Vacqueen": "21",
+      "FEELNEEDY": "18",
+      "PartsBling": "3",
+      "oneisall": "-"
+    },
+    {
+      "term": "wireless dog water fountain",
+      "weekly_search_volume": 569,
+      "suggested_usd": 1.89,
+      "low_usd": 1.35,
+      "high_usd": 2.34,
+      "Vacqueen": "3",
+      "FEELNEEDY": "2",
+      "PartsBling": "2",
+      "oneisall": "-"
+    },
+    {
+      "term": "dog water fountain with filter",
+      "weekly_search_volume": 531,
+      "suggested_usd": 2.66,
+      "low_usd": 1.93,
+      "high_usd": 3.43,
+      "Vacqueen": "-",
+      "FEELNEEDY": "-",
+      "PartsBling": "-",
+      "oneisall": "-SBV"
+    },
+    {
+      "term": "wireless dog fountain",
+      "weekly_search_volume": 268,
+      "suggested_usd": 1.95,
+      "low_usd": 1.51,
+      "high_usd": 2.53,
+      "Vacqueen": "-SBV",
+      "FEELNEEDY": "7",
+      "PartsBling": "10",
+      "oneisall": "-"
+    },
+    {
+      "term": "large capacity dog water fountain",
+      "weekly_search_volume": 180,
+      "suggested_usd": 1.9,
+      "low_usd": 1.34,
+      "high_usd": 2.31,
+      "Vacqueen": "-",
+      "FEELNEEDY": "-",
+      "PartsBling": "18",
+      "oneisall": "6SBV"
+    },
+    {
+      "term": "dog water fountain wireless",
+      "weekly_search_volume": 184,
+      "suggested_usd": 1.81,
+      "low_usd": 1.41,
+      "high_usd": 2.23,
+      "Vacqueen": "20SBV",
+      "FEELNEEDY": "18",
+      "PartsBling": "-",
+      "oneisall": "-"
+    },
+    {
+      "term": "cordless water fountain for dogs",
+      "weekly_search_volume": 149,
+      "suggested_usd": 1.94,
+      "low_usd": 1.47,
+      "high_usd": 2.51,
+      "Vacqueen": "24",
+      "FEELNEEDY": "4",
+      "PartsBling": "14",
+      "oneisall": "-"
+    },
+    {
+      "term": "wireless water fountain for dogs",
+      "weekly_search_volume": 132,
+      "suggested_usd": 1.74,
+      "low_usd": 1.39,
+      "high_usd": 2.12,
+      "Vacqueen": "-",
+      "FEELNEEDY": "5",
+      "PartsBling": "19",
+      "oneisall": "-"
+    }
+  ]
+}

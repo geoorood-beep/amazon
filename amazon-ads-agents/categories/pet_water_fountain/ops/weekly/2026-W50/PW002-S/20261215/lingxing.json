@@ -1,0 +1,68 @@
+{
+  "marketplace": "US",
+  "currency": "USD",
+  "model": "PW002-S",
+  "asin": "B0HK7S7TYM",
+  "msku": "DWF-002",
+  "archive_date_beijing": "2026-12-15",
+  "source": "领星",
+  "timezone": "America/Los_Angeles",
+  "status": "本次未能在本机读取广告报表。周一选区跨周，未用于拆分或补零。",
+  "periods": [
+    {
+      "week": "2026-W50",
+      "start_pacific": "2026-12-07",
+      "end_pacific": "2026-12-13",
+      "role": "上一个完整周",
+      "status": "未取得分周报表",
+      "metrics": {
+        "impressions": null,
+        "clicks": null,
+        "spend_usd": null,
+        "orders": null,
+        "sales_usd": null,
+        "cpc_usd": null,
+        "cvr_pct": null,
+        "acos_pct": null
+      }
+    },
+    {
+      "week": "2026-W49",
+      "start_pacific": "2026-11-30",
+      "end_pacific": "2026-12-06",
+      "role": "延迟归因复查",
+      "status": "未取得分周报表",
+      "metrics": {
+        "impressions": null,
+        "clicks": null,
+        "spend_usd": null,
+        "orders": null,
+        "sales_usd": null,
+        "cpc_usd": null,
+        "cvr_pct": null,
+        "acos_pct": null
+      }
+    }
+  ],
+  "comparable_weekly_change": null,
+  "current_settings": null,
+  "current_price_usd": null,
+  "last_observation": {
+    "file": "../baseline-20261214/lingxing.json",
+    "snapshot_date_beijing": "2026-12-14",
+    "observed_range_pacific": [
+      "2026-12-01",
+      "2026-12-13"
+    ],
+    "display_price": 79.99,
+    "negative_targeting": "页面未见否定关键词或否定商品",
+    "daily_budget_configured_total_usd": 122,
+    "active_campaigns": 0,
+    "keyword_target_count": 116,
+    "unique_keyword_count": 88
+  },
+  "notes": [
+    "上次观测的展示价、开关和预算只代表采集时点。逐条设置见原快照。",
+    "当周未核实的指标全部留空。不能据此判断未投放、无订单或无花费。"
+  ]
+}

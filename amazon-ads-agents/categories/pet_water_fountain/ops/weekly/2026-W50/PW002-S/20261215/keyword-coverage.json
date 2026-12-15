@@ -1,0 +1,432 @@
+{
+  "observation_date_beijing": "2026-12-14",
+  "files": [
+    "../baseline-20261214/lingxing.json",
+    "./xiyou-terms.json"
+  ],
+  "method": "忽略大小写和多余空格，按完整关键词文本相等关联。活动序号对应基线。无同名设置仍可能通过其他匹配方式触发。此表不表示实际曝光。",
+  "configured_manual_target_counts": {
+    "词组匹配": 93,
+    "精准匹配": 13,
+    "广泛匹配": 10
+  },
+  "distinct_manual_terms": 88,
+  "distinct_term_match_pairs": 108,
+  "samples": 19,
+  "samples_with_same_text": 13,
+  "overlapping_term_match_pairs": [
+    {
+      "term": "wireless dog water fountain",
+      "match": "词组匹配",
+      "campaign_nos": [
+        1,
+        8
+      ]
+    },
+    {
+      "term": "dog water fountain",
+      "match": "精准匹配",
+      "campaign_nos": [
+        3,
+        4,
+        8
+      ]
+    },
+    {
+      "term": "dog water fountain",
+      "match": "词组匹配",
+      "campaign_nos": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "term": "dog water bowl",
+      "match": "精准匹配",
+      "campaign_nos": [
+        4,
+        8
+      ]
+    },
+    {
+      "term": "pet fountain",
+      "match": "词组匹配",
+      "campaign_nos": [
+        5,
+        8
+      ]
+    },
+    {
+      "term": "dog water bowl",
+      "match": "词组匹配",
+      "campaign_nos": [
+        5,
+        8
+      ]
+    }
+  ],
+  "campaigns": [
+    {
+      "campaign_no": 1,
+      "campaign": "DWF002wireless PH",
+      "ad_group": "DWF002wireless PH",
+      "campaign_enabled": false,
+      "ad_group_enabled": false,
+      "product_enabled": true,
+      "daily_budget_usd": 20,
+      "default_bid_usd": 0.75,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null
+    },
+    {
+      "campaign_no": 2,
+      "campaign": "DWF002stainless steel PH",
+      "ad_group": "DWF002stainless steel PH",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 15,
+      "default_bid_usd": 0.77,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null
+    },
+    {
+      "campaign_no": 3,
+      "campaign": "DWF002 EX PH 低dog water fountain",
+      "ad_group": "DWF002 EX PH 低dog water fountain",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 15,
+      "default_bid_usd": 1.24,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null
+    },
+    {
+      "campaign_no": 4,
+      "campaign": "DWF002大词EX2个",
+      "ad_group": "PW002大词EX2个",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": false,
+      "daily_budget_usd": 10,
+      "default_bid_usd": 0.75,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null
+    },
+    {
+      "campaign_no": 5,
+      "campaign": "DWF002超准77个词PH",
+      "ad_group": "DWF002超准77个词PH",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 20,
+      "default_bid_usd": 0.8,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null
+    },
+    {
+      "campaign_no": 6,
+      "campaign": "DWF002紧密广泛",
+      "ad_group": "DWF002紧密广泛",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 10,
+      "default_bid_usd": 1.4,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": {
+        "close": 1.4,
+        "loose": 1.3,
+        "substitutes": null,
+        "complements": null
+      }
+    },
+    {
+      "campaign_no": 7,
+      "campaign": "DWF002紧密广泛低",
+      "ad_group": "DWF002紧密广泛低",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 12,
+      "default_bid_usd": 0.95,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": {
+        "close": 0.95,
+        "loose": 0.95,
+        "substitutes": null,
+        "complements": null
+      }
+    },
+    {
+      "campaign_no": 8,
+      "campaign": "DWF002精词全开捡漏",
+      "ad_group": "DWF002精词全开捡漏",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 20,
+      "default_bid_usd": 0.77,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null
+    }
+  ],
+  "coverage": [
+    {
+      "term": "dog water fountain",
+      "manual_targets": [
+        {
+          "campaign_no": 3,
+          "match": "精准匹配",
+          "configured_bid_usd": 1.1,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 3,
+          "match": "词组匹配",
+          "configured_bid_usd": 1,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 4,
+          "match": "精准匹配",
+          "configured_bid_usd": 1.7,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.5,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "精准匹配",
+          "configured_bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "词组匹配",
+          "configured_bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "广泛匹配",
+          "configured_bid_usd": 0.98,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "selene dog water fountain",
+      "manual_targets": []
+    },
+    {
+      "term": "dog water bowl",
+      "manual_targets": [
+        {
+          "campaign_no": 4,
+          "match": "精准匹配",
+          "configured_bid_usd": 1.7,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.5,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "精准匹配",
+          "configured_bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "词组匹配",
+          "configured_bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "广泛匹配",
+          "configured_bid_usd": 0.98,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "dog fountain water bowl",
+      "manual_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "pet water fountain",
+      "manual_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "vewo dog water fountain",
+      "manual_targets": []
+    },
+    {
+      "term": "dog water fountain stainless steel",
+      "manual_targets": [
+        {
+          "campaign_no": 2,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.6,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "water fountain for dogs inside",
+      "manual_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "stainless steel dog water fountain",
+      "manual_targets": [
+        {
+          "campaign_no": 2,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.6,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "large dog water fountain",
+      "manual_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "dog water fountain for large dogs",
+      "manual_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "cordless dog water fountain",
+      "manual_targets": [
+        {
+          "campaign_no": 1,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.6,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "wireless dog water fountain",
+      "manual_targets": [
+        {
+          "campaign_no": 1,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.6,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "精准匹配",
+          "configured_bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "词组匹配",
+          "configured_bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "广泛匹配",
+          "configured_bid_usd": 0.98,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "dog water fountain with filter",
+      "manual_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "wireless dog fountain",
+      "manual_targets": [
+        {
+          "campaign_no": 1,
+          "match": "词组匹配",
+          "configured_bid_usd": 1.6,
+          "target_enabled": true
+        }
+      ]
+    },
+    {
+      "term": "large capacity dog water fountain",
+      "manual_targets": []
+    },
+    {
+      "term": "dog water fountain wireless",
+      "manual_targets": []
+    },
+    {
+      "term": "cordless water fountain for dogs",
+      "manual_targets": []
+    },
+    {
+      "term": "wireless water fountain for dogs",
+      "manual_targets": []
+    }
+  ]
+}
