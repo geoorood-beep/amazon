@@ -1,0 +1,637 @@
+{
+  "observation_date_beijing": "2026-12-23",
+  "files": [
+    "./lingxing.json",
+    "./xiyou-products.json",
+    "./xiyou-terms.json"
+  ],
+  "previous_settings": "../../../2026-W50/PW002-S/baseline-20261214/lingxing.json",
+  "previous_xiyou_files": "../../../2026-W50/PW002-S/20261215/",
+  "method": "按同一子体和相同关键词分别对照。英文忽略大小写，归并多余空格，整词组相等。未配置同名手动词仍可能通过其他投放触发。同词重复仅代表设置重合。活动编号对应本期领星文件，所有活动当前暂停。",
+  "limitations": "前次设置及西柚观测采于北京时间 12 月 14 日，本次为 12 月 23 日。西柚广告窗口分别为美西 12 月 6–12 日和 15–21 日。单价分别取 12 日和 21 日曲线。周搜索量起止日未公布，差值仅比较两次读数，不能视作相邻两周涨跌。",
+  "configured_manual_target_counts": {
+    "词组匹配": 93,
+    "精准匹配": 18,
+    "广泛匹配": 13
+  },
+  "distinct_manual_terms": 88,
+  "distinct_term_match_pairs": 114,
+  "samples": 19,
+  "samples_with_same_text": 13,
+  "overlapping_term_match_pairs": [
+    {
+      "term": "wireless dog water fountain",
+      "match": "词组匹配",
+      "campaign_nos": [
+        1,
+        8
+      ]
+    },
+    {
+      "term": "dog water fountain",
+      "match": "精准匹配",
+      "campaign_nos": [
+        3,
+        4,
+        8
+      ]
+    },
+    {
+      "term": "dog water fountain",
+      "match": "词组匹配",
+      "campaign_nos": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "term": "dog water bowl",
+      "match": "精准匹配",
+      "campaign_nos": [
+        4,
+        8
+      ]
+    },
+    {
+      "term": "dog water bowl",
+      "match": "词组匹配",
+      "campaign_nos": [
+        5,
+        8
+      ]
+    },
+    {
+      "term": "pet fountain",
+      "match": "词组匹配",
+      "campaign_nos": [
+        5,
+        8
+      ]
+    },
+    {
+      "term": "wireless dog water fountain",
+      "match": "精准匹配",
+      "campaign_nos": [
+        8,
+        13
+      ]
+    },
+    {
+      "term": "dog water fountain",
+      "match": "广泛匹配",
+      "campaign_nos": [
+        8,
+        9
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "dog water fountain",
+      "weekly_search_volume": 55820,
+      "weekly_search_volume_snapshot_delta": 22354,
+      "suggested_usd": 1.98,
+      "suggested_bid_snapshot_delta_usd": 0.11,
+      "competitors_with_positive_ad_share_in_sample": 11,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 3,
+          "match": "精准匹配",
+          "bid_usd": 1.1,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 3,
+          "match": "词组匹配",
+          "bid_usd": 1.0,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 4,
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 9,
+          "match": "广泛匹配",
+          "bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 7
+    },
+    {
+      "term": "selene dog water fountain",
+      "weekly_search_volume": 14920,
+      "weekly_search_volume_snapshot_delta": -672,
+      "suggested_usd": 1.74,
+      "suggested_bid_snapshot_delta_usd": 0.12,
+      "competitors_with_positive_ad_share_in_sample": 10,
+      "current_same_text_targets": [],
+      "prior_same_text_target_count": 0
+    },
+    {
+      "term": "dog water bowl",
+      "weekly_search_volume": 13501,
+      "weekly_search_volume_snapshot_delta": 760,
+      "suggested_usd": 1.8,
+      "suggested_bid_snapshot_delta_usd": 0.25,
+      "competitors_with_positive_ad_share_in_sample": 6,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 4,
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 5
+    },
+    {
+      "term": "dog fountain water bowl",
+      "weekly_search_volume": 5353,
+      "weekly_search_volume_snapshot_delta": 429,
+      "suggested_usd": 1.98,
+      "suggested_bid_snapshot_delta_usd": 0.12,
+      "competitors_with_positive_ad_share_in_sample": 10,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "pet water fountain",
+      "weekly_search_volume": 11992,
+      "weekly_search_volume_snapshot_delta": 131,
+      "suggested_usd": 1.97,
+      "suggested_bid_snapshot_delta_usd": 0.06,
+      "competitors_with_positive_ad_share_in_sample": 8,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "vewo dog water fountain",
+      "weekly_search_volume": 6184,
+      "weekly_search_volume_snapshot_delta": -845,
+      "suggested_usd": 2.07,
+      "suggested_bid_snapshot_delta_usd": 0.14,
+      "competitors_with_positive_ad_share_in_sample": 11,
+      "current_same_text_targets": [],
+      "prior_same_text_target_count": 0
+    },
+    {
+      "term": "dog water fountain stainless steel",
+      "weekly_search_volume": 3444,
+      "weekly_search_volume_snapshot_delta": 187,
+      "suggested_usd": 1.86,
+      "suggested_bid_snapshot_delta_usd": 0.03,
+      "competitors_with_positive_ad_share_in_sample": 11,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 2,
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 11,
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 12,
+          "match": "广泛匹配",
+          "bid_usd": 1.45,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "water fountain for dogs inside",
+      "weekly_search_volume": 5645,
+      "weekly_search_volume_snapshot_delta": 340,
+      "suggested_usd": 1.98,
+      "suggested_bid_snapshot_delta_usd": 0.19,
+      "competitors_with_positive_ad_share_in_sample": 8,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "stainless steel dog water fountain",
+      "weekly_search_volume": 2785,
+      "weekly_search_volume_snapshot_delta": 308,
+      "suggested_usd": 2.01,
+      "suggested_bid_snapshot_delta_usd": 0.09,
+      "competitors_with_positive_ad_share_in_sample": 8,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 2,
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 11,
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 12,
+          "match": "广泛匹配",
+          "bid_usd": 1.45,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "large dog water fountain",
+      "weekly_search_volume": 1188,
+      "weekly_search_volume_snapshot_delta": -288,
+      "suggested_usd": 1.75,
+      "suggested_bid_snapshot_delta_usd": -0.11,
+      "competitors_with_positive_ad_share_in_sample": 4,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "dog water fountain for large dogs",
+      "weekly_search_volume": 570,
+      "weekly_search_volume_snapshot_delta": -20,
+      "suggested_usd": 1.66,
+      "suggested_bid_snapshot_delta_usd": -0.08,
+      "competitors_with_positive_ad_share_in_sample": 1,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "cordless dog water fountain",
+      "weekly_search_volume": 652,
+      "weekly_search_volume_snapshot_delta": 165,
+      "suggested_usd": 1.85,
+      "suggested_bid_snapshot_delta_usd": -0.01,
+      "competitors_with_positive_ad_share_in_sample": 6,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 1,
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 13,
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "wireless dog water fountain",
+      "weekly_search_volume": 581,
+      "weekly_search_volume_snapshot_delta": 12,
+      "suggested_usd": 1.91,
+      "suggested_bid_snapshot_delta_usd": 0.02,
+      "competitors_with_positive_ad_share_in_sample": 5,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 1,
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 8,
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 13,
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 4
+    },
+    {
+      "term": "dog water fountain with filter",
+      "weekly_search_volume": 339,
+      "weekly_search_volume_snapshot_delta": -192,
+      "suggested_usd": 3.23,
+      "suggested_bid_snapshot_delta_usd": 0.57,
+      "competitors_with_positive_ad_share_in_sample": 0,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 5,
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "wireless dog fountain",
+      "weekly_search_volume": 252,
+      "weekly_search_volume_snapshot_delta": -16,
+      "suggested_usd": 1.81,
+      "suggested_bid_snapshot_delta_usd": -0.14,
+      "competitors_with_positive_ad_share_in_sample": 3,
+      "current_same_text_targets": [
+        {
+          "campaign_no": 1,
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "target_enabled": true
+        },
+        {
+          "campaign_no": 13,
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "target_enabled": true
+        }
+      ],
+      "prior_same_text_target_count": 1
+    },
+    {
+      "term": "large capacity dog water fountain",
+      "weekly_search_volume": 281,
+      "weekly_search_volume_snapshot_delta": 101,
+      "suggested_usd": 1.99,
+      "suggested_bid_snapshot_delta_usd": 0.09,
+      "competitors_with_positive_ad_share_in_sample": 0,
+      "current_same_text_targets": [],
+      "prior_same_text_target_count": 0
+    },
+    {
+      "term": "dog water fountain wireless",
+      "weekly_search_volume": 203,
+      "weekly_search_volume_snapshot_delta": 19,
+      "suggested_usd": 1.83,
+      "suggested_bid_snapshot_delta_usd": 0.02,
+      "competitors_with_positive_ad_share_in_sample": 2,
+      "current_same_text_targets": [],
+      "prior_same_text_target_count": 0
+    },
+    {
+      "term": "cordless water fountain for dogs",
+      "weekly_search_volume": 126,
+      "weekly_search_volume_snapshot_delta": -23,
+      "suggested_usd": 1.83,
+      "suggested_bid_snapshot_delta_usd": -0.11,
+      "competitors_with_positive_ad_share_in_sample": 1,
+      "current_same_text_targets": [],
+      "prior_same_text_target_count": 0
+    },
+    {
+      "term": "wireless water fountain for dogs",
+      "weekly_search_volume": 153,
+      "weekly_search_volume_snapshot_delta": 21,
+      "suggested_usd": 1.71,
+      "suggested_bid_snapshot_delta_usd": -0.03,
+      "competitors_with_positive_ad_share_in_sample": 2,
+      "current_same_text_targets": [],
+      "prior_same_text_target_count": 0
+    }
+  ],
+  "matched_child_comparisons": [
+    {
+      "asin": "B0FKBCNBKZ",
+      "group": "无线主对照",
+      "brand": "Cityflee",
+      "prior_single_usd": 52.97,
+      "current_single_usd": 49.99,
+      "single_usd_delta": -2.98,
+      "prior_ad_share_pct": 0,
+      "current_ad_share_pct": 68.61,
+      "prior_ad_term_count": 0,
+      "current_ad_term_count": 31
+    },
+    {
+      "asin": "B0HJ8GTC7C",
+      "group": "无线主对照",
+      "brand": "PartsBling",
+      "prior_single_usd": 59.99,
+      "current_single_usd": 59.98,
+      "single_usd_delta": -0.01,
+      "prior_ad_share_pct": 48,
+      "current_ad_share_pct": 33.0,
+      "prior_ad_term_count": 106,
+      "current_ad_term_count": 134
+    },
+    {
+      "asin": "B0HNNWT13V",
+      "group": "无线主对照",
+      "brand": "Invengo",
+      "prior_single_usd": 59.99,
+      "current_single_usd": 59.98,
+      "single_usd_delta": -0.01,
+      "prior_ad_share_pct": 28,
+      "current_ad_share_pct": 44.51,
+      "prior_ad_term_count": 363,
+      "current_ad_term_count": 486
+    },
+    {
+      "asin": "B0G52BXW5H",
+      "group": "无线主对照",
+      "brand": "Vacqueen",
+      "prior_single_usd": 61.35,
+      "current_single_usd": 61.35,
+      "single_usd_delta": 0.0,
+      "prior_ad_share_pct": 35,
+      "current_ad_share_pct": 48.6,
+      "prior_ad_term_count": 134,
+      "current_ad_term_count": 277
+    },
+    {
+      "asin": "B0DXPTTKW2",
+      "group": "仅确认钢碗或钢制饮水面",
+      "brand": "SIBAYS",
+      "prior_single_usd": 60.99,
+      "current_single_usd": 62.99,
+      "single_usd_delta": 2.0,
+      "prior_ad_share_pct": 2,
+      "current_ad_share_pct": 0,
+      "prior_ad_term_count": 96,
+      "current_ad_term_count": 0
+    },
+    {
+      "asin": "B0H94T6RC2",
+      "group": "仅确认钢碗或钢制饮水面",
+      "brand": "MUBBI",
+      "prior_single_usd": 59.99,
+      "current_single_usd": 62.99,
+      "single_usd_delta": 3.0,
+      "prior_ad_share_pct": 12,
+      "current_ad_share_pct": 20.89,
+      "prior_ad_term_count": 236,
+      "current_ad_term_count": 366
+    },
+    {
+      "asin": "B0HP94C3LZ",
+      "group": "仅确认钢碗或钢制饮水面",
+      "brand": "VEWO",
+      "prior_single_usd": 109.99,
+      "current_single_usd": 103.99,
+      "single_usd_delta": -6.0,
+      "prior_ad_share_pct": 11,
+      "current_ad_share_pct": 15.79,
+      "prior_ad_term_count": 247,
+      "current_ad_term_count": 108
+    },
+    {
+      "asin": "B0GX5X4BNF",
+      "group": "供电待核",
+      "brand": "SOVELIVEE",
+      "prior_single_usd": 55.24,
+      "current_single_usd": 54.14,
+      "single_usd_delta": -1.1,
+      "prior_ad_share_pct": 42,
+      "current_ad_share_pct": 57.44,
+      "prior_ad_term_count": 297,
+      "current_ad_term_count": 327
+    },
+    {
+      "asin": "B0FH33SX4J",
+      "group": "容量边界",
+      "brand": "FEELNEEDY",
+      "prior_single_usd": 45.64,
+      "current_single_usd": 45.64,
+      "single_usd_delta": 0.0,
+      "prior_ad_share_pct": 45,
+      "current_ad_share_pct": 32.17,
+      "prior_ad_term_count": 411,
+      "current_ad_term_count": 285
+    },
+    {
+      "asin": "B0H1W8Z6CY",
+      "group": "插电",
+      "brand": "HINTON",
+      "prior_single_usd": 44.64,
+      "current_single_usd": 49.99,
+      "single_usd_delta": 5.35,
+      "prior_ad_share_pct": 24,
+      "current_ad_share_pct": 0,
+      "prior_ad_term_count": 96,
+      "current_ad_term_count": 0
+    },
+    {
+      "asin": "B0DS2N3T3X",
+      "group": "插电",
+      "brand": "oneisall",
+      "prior_single_usd": 55.98,
+      "current_single_usd": 55.99,
+      "single_usd_delta": 0.01,
+      "prior_ad_share_pct": 27,
+      "current_ad_share_pct": 24.53,
+      "prior_ad_term_count": 174,
+      "current_ad_term_count": 92
+    }
+  ],
+  "matched_wireless_median_usd": {
+    "children": 4,
+    "prior": 59.99,
+    "current": 59.98
+  }
+}

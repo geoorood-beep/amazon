@@ -1,0 +1,1113 @@
+{
+  "marketplace": "US",
+  "currency": "USD",
+  "model": "PW002-S",
+  "asin": "B0HK7S7TYM",
+  "msku": "DWF-002",
+  "snapshot_date_beijing": "2026-12-23",
+  "timezone": "America/Los_Angeles",
+  "source": "领星商品推广（SP）与 Listing",
+  "scope": "仅本品美国站子体。两周各自核对了 13 条同一 ASIN 和 MSKU 的广告商品记录。",
+  "reported_update_pacific": {
+    "campaigns": "2026-12-22 12:12",
+    "ads": "2026-12-18 02:22",
+    "keywords": "2026-12-18 02:19",
+    "placements": "2026-12-18 02:19",
+    "ad_groups": "2026-12-18 02:22"
+  },
+  "attribution_window_days": null,
+  "periods": [
+    {
+      "week": "2026-W51",
+      "start_pacific": "2026-12-14",
+      "end_pacific": "2026-12-20",
+      "role": "上一个完整周",
+      "metrics": {
+        "impressions": 7,
+        "clicks": 0,
+        "spend_usd": 0,
+        "orders": 0,
+        "sales_usd": 0,
+        "ctr_pct": 0,
+        "cpc_usd": null,
+        "cvr_pct": null,
+        "acos_pct": null
+      },
+      "keyword_with_impressions": {
+        "campaign": "DWF002dog water fountain BR",
+        "keyword": "dog water fountain",
+        "match": "广泛匹配",
+        "impressions": 7,
+        "clicks": 0,
+        "spend_usd": 0,
+        "orders": 0,
+        "sales_usd": 0
+      },
+      "reported_placements": [
+        {
+          "placement": "商品页面",
+          "impressions": 6,
+          "clicks": 0,
+          "spend_usd": 0,
+          "orders": 0,
+          "sales_usd": 0
+        },
+        {
+          "placement": "搜索结果的其余位置",
+          "impressions": 1,
+          "clicks": 0,
+          "spend_usd": 0,
+          "orders": 0,
+          "sales_usd": 0
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "start_pacific": "2026-12-07",
+      "end_pacific": "2026-12-13",
+      "role": "延迟归因复查",
+      "metrics": {
+        "impressions": 0,
+        "clicks": 0,
+        "spend_usd": null,
+        "orders": 0,
+        "sales_usd": null,
+        "ctr_pct": null,
+        "cpc_usd": null,
+        "cvr_pct": null,
+        "acos_pct": null
+      },
+      "attributed_order_increment": null,
+      "attributed_sales_increment_usd": null,
+      "notes": "本次首次读到该周独立报表。花费和广告销售额显示为双横线。此前没有同周期读数，无法计算延迟归因增量。"
+    }
+  ],
+  "comparable_weekly_change": {
+    "impressions_delta": 7,
+    "impressions_change_pct": null,
+    "clicks_delta": 0,
+    "orders_delta": 0,
+    "spend_delta_usd": null,
+    "sales_delta_usd": null
+  },
+  "current_price_usd": 59,
+  "listing": {
+    "status": "在售",
+    "list_price_usd": 89.99,
+    "price_usd": 59,
+    "promotional_price_usd": 59,
+    "strikethrough": "无划线价",
+    "coupon": null,
+    "deal": null
+  },
+  "negative_targeting": {
+    "negative_keywords": "暂无数据",
+    "negative_products": "暂无数据",
+    "scope": "两类否定页均无可见记录。未单独确认本品的历史否定设置。"
+  },
+  "manual_product_targeting": "按本品 ASIN 筛选后显示暂无数据。",
+  "active_campaigns": 0,
+  "daily_budget_configured_total_usd": 234,
+  "campaign_count": 13,
+  "auto_campaign_count": 3,
+  "manual_campaign_count": 10,
+  "keyword_target_count": 124,
+  "unique_keyword_count": 88,
+  "match_counts": {
+    "词组匹配": 93,
+    "精准匹配": 18,
+    "广泛匹配": 13
+  },
+  "unique_keyword_match_count": 114,
+  "repeated_keyword_match_count": 8,
+  "auto_target_count": 12,
+  "enabled_auto_targets": 5,
+  "notes": [
+    "两周实绩均已用广告活动和广告商品报表交叉核对。广告商品、关键词、广告位和广告组报告标注的更新时间早于周末。关键词与广告位的可见曝光均与活动汇总相符，12 月 18 日更新时刻之后的明细完整性仍需复核。",
+    "关键词指设置的投放词。未核实买家搜索词。未取得的字段和分母为零的比率均留空。",
+    "价格、开关、出价与日预算均为补采当天的快照。无法从当前开关判断整周是否开启。活动均暂停，日预算合计仅表示配置金额。",
+    "活动编号仅供本档案内对照。广告位加价对搜索顶部、搜索其余位置和商品页均相同。自动定向的竞价与开关分列，关闭时仍保留页面显示的出价。"
+  ],
+  "campaigns": [
+    {
+      "id": 1,
+      "campaign": "DWF002wireless PH",
+      "ad_group": "DWF002wireless PH",
+      "campaign_enabled": false,
+      "ad_group_enabled": false,
+      "product_enabled": true,
+      "daily_budget_usd": 20,
+      "default_bid_usd": 0.75,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "cordless dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "enabled": true
+        },
+        {
+          "keyword": "wireless dog fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "enabled": true
+        },
+        {
+          "keyword": "wireless dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "campaign": "DWF002stainless steel PH",
+      "ad_group": "DWF002stainless steel PH",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 15,
+      "default_bid_usd": 0.77,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "dog water fountain stainless steel",
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "enabled": true
+        },
+        {
+          "keyword": "stainless steel dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.6,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "campaign": "DWF002 EX PH 低dog water fountain",
+      "ad_group": "DWF002 EX PH 低dog water fountain",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 15,
+      "default_bid_usd": 1.24,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "dog water fountain",
+          "match": "精准匹配",
+          "bid_usd": 1.1,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.0,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "campaign": "DWF002大词EX2个",
+      "ad_group": "PW002大词EX2个",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 10,
+      "default_bid_usd": 0.75,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "dog water bowl",
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain",
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "campaign": "DWF002超准77个词PH",
+      "ad_group": "DWF002超准77个词PH",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 20,
+      "default_bid_usd": 0.8,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "animal water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "anti biofilm dog water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "auto dog water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "auto water dog bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "automatic dog water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "automatic dog water dispenser",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "automatic water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "automatic water bowl for dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "automatic water dispenser for dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "bebedero de agua para perros",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "bebederos para perros",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "cat and dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "cat fountain no filter needed",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "cat water bowls",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "cat water fountain no filter needed",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "circulating water bowl for dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "continuous water bowl for dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "cordless pet water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dispensador de agua para perros",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog and cat water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog automatic water dispenser",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog bowl water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog filtered water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog fountain filter replacement",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog fountain filters",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog fountain water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water bowl dispenser",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water bowl filter",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water bowl fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water dispenser",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain filters replacement",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain for large dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain with filter",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain with filtration system",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "dog watering bowl fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "filtered dog water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "filtered dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "filterless pet water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "filters for dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "flowing water bowl for dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "freshflow dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "fuente de agua para gatos",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "large cat water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "large dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "large pet water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "large water bowl for dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "pet bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "pet bowls",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "pet fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "pet water",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "pet water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "pet water dispenser",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "pet water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "pet water fountain filter",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "rhykin fresh flow dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "small dog water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "small fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "small water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "stainless steel dog water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "stainless steel water fountain",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water bowl",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water bowl cat",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water bowl dog",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water bowl for dog",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water bowl for dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water bowls",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water bowls for cats",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water dish for dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water dispenser for cats",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water dispenser for dogs",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water fountain filter",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water fountain for dogs inside",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "water fountain for pets",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        },
+        {
+          "keyword": "waterbowl for dog",
+          "match": "词组匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "campaign": "DWF002紧密广泛",
+      "ad_group": "DWF002紧密广泛",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 12,
+      "default_bid_usd": 1.4,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": {
+        "close": 1.4,
+        "loose": 1.3,
+        "substitutes": 0.75,
+        "complements": 0.75
+      },
+      "auto_enabled": {
+        "close": true,
+        "loose": true,
+        "substitutes": false,
+        "complements": false
+      },
+      "manual_targets": []
+    },
+    {
+      "id": 7,
+      "campaign": "DWF002紧密广泛低",
+      "ad_group": "DWF002紧密广泛低",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 12,
+      "default_bid_usd": 0.95,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": {
+        "close": 0.95,
+        "loose": 0.95,
+        "substitutes": 0.75,
+        "complements": 0.75
+      },
+      "auto_enabled": {
+        "close": true,
+        "loose": true,
+        "substitutes": false,
+        "complements": false
+      },
+      "manual_targets": []
+    },
+    {
+      "id": 8,
+      "campaign": "DWF002精词全开捡漏",
+      "ad_group": "DWF002精词全开捡漏",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 20,
+      "default_bid_usd": 0.77,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "cat fountain",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog fountain",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog fountains",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water bowl",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain pet",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "pet fountain",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "water fountain",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "water fountain cat",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "wireless dog water fountain",
+          "match": "精准匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "cat fountain",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog fountain",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog fountains",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water bowl",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain pet",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "pet fountain",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "water fountain",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "water fountain cat",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "wireless dog water fountain",
+          "match": "词组匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "cat fountain",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog fountain",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog fountains",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water bowl",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "dog water fountain pet",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "pet fountain",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "water fountain",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "water fountain cat",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        },
+        {
+          "keyword": "wireless dog water fountain",
+          "match": "广泛匹配",
+          "bid_usd": 0.98,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "campaign": "DWF002dog water fountain BR",
+      "ad_group": "DWF002dog water fountain BR",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 25,
+      "default_bid_usd": 0.78,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "dog water fountain",
+          "match": "广泛匹配",
+          "bid_usd": 1.5,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "campaign": "DWF002-关键词",
+      "ad_group": "DWF002-关键词",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 15,
+      "default_bid_usd": 1.25,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": {
+        "close": 1.25,
+        "loose": 0.75,
+        "substitutes": 0.75,
+        "complements": 0.75
+      },
+      "auto_enabled": {
+        "close": true,
+        "loose": false,
+        "substitutes": false,
+        "complements": false
+      },
+      "manual_targets": []
+    },
+    {
+      "id": 11,
+      "campaign": "DWF002stainless steel EX",
+      "ad_group": "DWF002stainless steel EX",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 25,
+      "default_bid_usd": 0.78,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "dog water fountain stainless steel",
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "enabled": true
+        },
+        {
+          "keyword": "stainless steel dog water fountain",
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "campaign": "DWF002stainless steel BR",
+      "ad_group": "DWF002stainless steel BR",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 20,
+      "default_bid_usd": 0.78,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "dog water fountain stainless steel",
+          "match": "广泛匹配",
+          "bid_usd": 1.45,
+          "enabled": true
+        },
+        {
+          "keyword": "stainless steel dog water fountain",
+          "match": "广泛匹配",
+          "bid_usd": 1.45,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "campaign": "DWF002wireless EX",
+      "ad_group": "DWF002wireless EX",
+      "campaign_enabled": false,
+      "ad_group_enabled": true,
+      "product_enabled": true,
+      "daily_budget_usd": 25,
+      "default_bid_usd": 0.75,
+      "bid_strategy": "固定",
+      "placement_boost_pct": 0,
+      "auto_bids_usd": null,
+      "auto_enabled": null,
+      "manual_targets": [
+        {
+          "keyword": "cordless dog water fountain",
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "enabled": true
+        },
+        {
+          "keyword": "wireless dog fountain",
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "enabled": true
+        },
+        {
+          "keyword": "wireless dog water fountain",
+          "match": "精准匹配",
+          "bid_usd": 1.7,
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}

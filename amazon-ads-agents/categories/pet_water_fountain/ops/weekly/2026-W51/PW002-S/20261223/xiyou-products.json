@@ -1,0 +1,466 @@
+{
+  "source": "西柚洞察美国站公开子体反查、关键词分析、价格趋势图",
+  "site": "US",
+  "currency": "USD",
+  "read_date_beijing": "2026-12-23",
+  "ad_analysis_pacific": [
+    "2026-12-15",
+    "2026-12-21"
+  ],
+  "price_chart_date_pacific": "2026-12-21",
+  "notes": [
+    "本机多 ASIN 对比页要求登录，未见本周一可复用的全量扫描。本档以各公开子体页所示最近完整七天为准。相对领星目标周晚一天，较上次西柚窗口起止各晚九天。",
+    "流量是西柚搜索结果前三页的估算权重，不含商品详情页，不能与领星广告曝光、点击、订单相加。SP、SB、SBV、SOR 是西柚展示位置分类。仅列页面有流量的类型，不推算活动数、预算、出价或父体表现。",
+    "display_price 是子体显示价。reference_price 是图中划线价。single_price 使用当日明确的 Deal 或券后单价，其余用可见单件价。多件优惠不摊到单件。未验证领券资格和结算价。优惠空值表示当日未核见，不能推断没有促销。",
+    "跟踪信息沿用上一期品名与分类。新增只代表本次首次纳入追踪，按公开标题核对容量、无线与不锈钢标注，未核实整机材质或父体关系。新样本品牌不明时留空。汇总按子体等权，排除容量边界、插电、仅确认钢面或钢碗、供电未核实的款式。"
+  ],
+  "own_child_estimate": {
+    "asin": "B0HK7S7TYM",
+    "display_price": 59.0,
+    "offer": null,
+    "xy_7d_traffic": 11,
+    "xy_7d_ad_traffic": 0,
+    "xy_ad_share_pct": 0,
+    "xy_child_ad_terms": 0,
+    "xy_natural_terms": 7,
+    "public_terms_total": 16,
+    "organic_rows_with_positive_score": [
+      {
+        "term": "wireless dog water fountain",
+        "score": 3,
+        "organic_rank": 84,
+        "observed_pacific": "2026-12-22 01:55"
+      },
+      {
+        "term": "wireless dog fountain",
+        "score": 2,
+        "organic_rank": 93,
+        "observed_pacific": "2026-12-22 04:09"
+      },
+      {
+        "term": "wireless dog water fountain stainless steel",
+        "score": 2,
+        "organic_rank": 52,
+        "observed_pacific": "2026-12-22 07:37"
+      },
+      {
+        "term": "dog water fountain battery operated",
+        "score": 1,
+        "organic_rank": 133,
+        "observed_pacific": "2026-12-22 10:11"
+      },
+      {
+        "term": "dog water fountain wireless",
+        "score": 1,
+        "organic_rank": 63,
+        "observed_pacific": "2026-12-22 05:01"
+      },
+      {
+        "term": "one is all water fountain",
+        "score": 1,
+        "organic_rank": 94,
+        "observed_pacific": "2026-12-22 08:38"
+      },
+      {
+        "term": "stainless steel dog water fountain",
+        "score": 1,
+        "organic_rank": 140,
+        "observed_pacific": "2026-12-21 13:56"
+      }
+    ]
+  },
+  "pokpet_separate_observation": null,
+  "pokpet_note": "自有品牌对照。在本次公开词表里没有查到可独立确认的同款样本，未列为竞品。",
+  "wireless_single_price_usd": {
+    "n": 9,
+    "low": 49.99,
+    "median": 59.99,
+    "high": 71.99
+  },
+  "products": [
+    {
+      "asin": "B0FKBCNBKZ",
+      "brand": "Cityflee",
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 12,
+      "new_to_tracking": false,
+      "display_price": 49.99,
+      "reference_price": 69.48,
+      "offer": null,
+      "single_price": 49.99,
+      "child": {
+        "xy_7d_traffic": 1287,
+        "xy_7d_ad_traffic": 883,
+        "xy_ad_share_pct": 68.61,
+        "xy_child_ad_terms": 31,
+        "ad_traffic_by_display_type": {
+          "SP": 883
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0HJ8GTC7C",
+      "brand": "PartsBling",
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 14,
+      "new_to_tracking": false,
+      "display_price": 59.98,
+      "reference_price": 79.99,
+      "offer": "Deal",
+      "single_price": 59.98,
+      "child": {
+        "xy_7d_traffic": 12398,
+        "xy_7d_ad_traffic": 4091,
+        "xy_ad_share_pct": 33.0,
+        "xy_child_ad_terms": 134,
+        "ad_traffic_by_display_type": {
+          "SP": 1568,
+          "SOR": 2523
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0HNNWT13V",
+      "brand": "Invengo",
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 8,
+      "new_to_tracking": false,
+      "display_price": 59.98,
+      "reference_price": 79.99,
+      "offer": "Deal",
+      "single_price": 59.98,
+      "child": {
+        "xy_7d_traffic": 114221,
+        "xy_7d_ad_traffic": 50845,
+        "xy_ad_share_pct": 44.51,
+        "xy_child_ad_terms": 486,
+        "ad_traffic_by_display_type": {
+          "SP": 13051,
+          "SB": 1445,
+          "SBV": 10020,
+          "SOR": 26329
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0G52BXW5H",
+      "brand": "Vacqueen",
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 10,
+      "new_to_tracking": false,
+      "display_price": 61.35,
+      "reference_price": null,
+      "offer": null,
+      "single_price": 61.35,
+      "child": {
+        "xy_7d_traffic": 33072,
+        "xy_7d_ad_traffic": 16073,
+        "xy_ad_share_pct": 48.6,
+        "xy_child_ad_terms": 277,
+        "ad_traffic_by_display_type": {
+          "SP": 12500,
+          "SBV": 3573
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0GVYQC9KB",
+      "brand": null,
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 8,
+      "public_title_fragment": "8L/270oz Cordless Stainless Steel Dog Water Fountain",
+      "new_to_tracking": true,
+      "display_price": 53.99,
+      "reference_price": 59.99,
+      "offer": "Deal",
+      "single_price": 53.99,
+      "child": {
+        "xy_7d_traffic": 1303,
+        "xy_7d_ad_traffic": 0,
+        "xy_ad_share_pct": 0,
+        "xy_child_ad_terms": 0,
+        "ad_traffic_by_display_type": {}
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0H4GHHFPD",
+      "brand": null,
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 13,
+      "public_title_fragment": "Large Cordless Dog Water Fountain Stainless Steel, 13L/3.4G",
+      "new_to_tracking": true,
+      "display_price": 69.99,
+      "reference_price": null,
+      "offer": "Coupon 减 10 美元",
+      "single_price": 59.99,
+      "child": {
+        "xy_7d_traffic": 8564,
+        "xy_7d_ad_traffic": 2651,
+        "xy_ad_share_pct": 30.96,
+        "xy_child_ad_terms": 95,
+        "ad_traffic_by_display_type": {
+          "SP": 1697,
+          "SOR": 954
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0HJYQ3S2T",
+      "brand": null,
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 11,
+      "public_title_fragment": "11L/2.9Gal Cordless Stainless Steel Dog Water Fountain",
+      "new_to_tracking": true,
+      "display_price": 79.98,
+      "reference_price": null,
+      "offer": "Coupon 20% off",
+      "single_price": 63.98,
+      "child": {
+        "xy_7d_traffic": 86337,
+        "xy_7d_ad_traffic": 59896,
+        "xy_ad_share_pct": 69.37,
+        "xy_child_ad_terms": 265,
+        "ad_traffic_by_display_type": {
+          "SP": 1877,
+          "SOR": 58019
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0H698Z9HC",
+      "brand": null,
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 10,
+      "public_title_fragment": "10L Wireless Stainless Steel Pet Water Fountain",
+      "new_to_tracking": true,
+      "display_price": 68.99,
+      "reference_price": null,
+      "offer": null,
+      "single_price": 68.99,
+      "child": {
+        "xy_7d_traffic": 8812,
+        "xy_7d_ad_traffic": 7878,
+        "xy_ad_share_pct": 89.4,
+        "xy_child_ad_terms": 265,
+        "ad_traffic_by_display_type": {
+          "SP": 4424,
+          "SOR": 3454
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0HKH3QH13",
+      "brand": "HoneyGuardian",
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 13,
+      "public_title_fragment": "13L Cordless Dog Water Fountain Stainless Steel",
+      "new_to_tracking": true,
+      "display_price": 89.99,
+      "reference_price": null,
+      "offer": "Coupon 20% off",
+      "single_price": 71.99,
+      "child": {
+        "xy_7d_traffic": 3787,
+        "xy_7d_ad_traffic": 1199,
+        "xy_ad_share_pct": 31.66,
+        "xy_child_ad_terms": 59,
+        "ad_traffic_by_display_type": {
+          "SP": 1199
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0DXPTTKW2",
+      "brand": "SIBAYS",
+      "group": "仅确认钢碗或钢制饮水面",
+      "type": "插电，钢制饮水面",
+      "liters": 15,
+      "new_to_tracking": false,
+      "display_price": 62.99,
+      "reference_price": null,
+      "offer": "Promotion 买 2 件省 5%",
+      "single_price": 62.99,
+      "child": {
+        "xy_7d_traffic": 218706,
+        "xy_7d_ad_traffic": 0,
+        "xy_ad_share_pct": 0,
+        "xy_child_ad_terms": 0,
+        "ad_traffic_by_display_type": {}
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0H94T6RC2",
+      "brand": "MUBBI",
+      "group": "仅确认钢碗或钢制饮水面",
+      "type": "插电，钢碗+ABS",
+      "liters": 14,
+      "new_to_tracking": false,
+      "display_price": 62.99,
+      "reference_price": 69.99,
+      "offer": null,
+      "single_price": 62.99,
+      "child": {
+        "xy_7d_traffic": 161591,
+        "xy_7d_ad_traffic": 33751,
+        "xy_ad_share_pct": 20.89,
+        "xy_child_ad_terms": 366,
+        "ad_traffic_by_display_type": {
+          "SP": 28834,
+          "SOR": 4917
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0HP94C3LZ",
+      "brand": "VEWO",
+      "group": "仅确认钢碗或钢制饮水面",
+      "type": "仅确认钢碗，电源待核",
+      "liters": 11,
+      "new_to_tracking": false,
+      "display_price": 109.99,
+      "reference_price": null,
+      "offer": "Coupon 减 6 美元",
+      "single_price": 103.99,
+      "child": {
+        "xy_7d_traffic": 127975,
+        "xy_7d_ad_traffic": 20211,
+        "xy_ad_share_pct": 15.79,
+        "xy_child_ad_terms": 108,
+        "ad_traffic_by_display_type": {
+          "SP": 12213,
+          "SB": 4048,
+          "SOR": 3950
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0GX5X4BNF",
+      "brand": "SOVELIVEE",
+      "group": "供电待核",
+      "type": "有电源适配器，电池待核",
+      "liters": 17,
+      "new_to_tracking": false,
+      "display_price": 54.14,
+      "reference_price": 64.99,
+      "offer": "Deal",
+      "single_price": 54.14,
+      "child": {
+        "xy_7d_traffic": 171920,
+        "xy_7d_ad_traffic": 98749,
+        "xy_ad_share_pct": 57.44,
+        "xy_child_ad_terms": 327,
+        "ad_traffic_by_display_type": {
+          "SP": 45301,
+          "SB": 1263,
+          "SOR": 52185
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0FH33SX4J",
+      "brand": "FEELNEEDY",
+      "group": "容量边界",
+      "type": "无线，约7L水箱加1L水盘",
+      "liters": 8,
+      "new_to_tracking": false,
+      "display_price": 45.64,
+      "reference_price": 54.99,
+      "offer": "Deal，Promotion 买 2 件省 5%",
+      "single_price": 45.64,
+      "child": {
+        "xy_7d_traffic": 86648,
+        "xy_7d_ad_traffic": 27871,
+        "xy_ad_share_pct": 32.17,
+        "xy_child_ad_terms": 285,
+        "ad_traffic_by_display_type": {
+          "SP": 19516,
+          "SOR": 8355
+        }
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0H1W8Z6CY",
+      "brand": "HINTON",
+      "group": "插电",
+      "type": "插电",
+      "liters": 12,
+      "new_to_tracking": false,
+      "display_price": 49.99,
+      "reference_price": 65.99,
+      "offer": null,
+      "single_price": 49.99,
+      "child": {
+        "xy_7d_traffic": 4389,
+        "xy_7d_ad_traffic": 0,
+        "xy_ad_share_pct": 0,
+        "xy_child_ad_terms": 0,
+        "ad_traffic_by_display_type": {}
+      },
+      "parent_estimates": null
+    },
+    {
+      "asin": "B0DS2N3T3X",
+      "brand": "oneisall",
+      "group": "插电",
+      "type": "插电，双滤芯",
+      "liters": 10,
+      "new_to_tracking": false,
+      "display_price": 55.99,
+      "reference_price": 69.99,
+      "offer": "Prime 55.99",
+      "single_price": 55.99,
+      "child": {
+        "xy_7d_traffic": 124222,
+        "xy_7d_ad_traffic": 30471,
+        "xy_ad_share_pct": 24.53,
+        "xy_child_ad_terms": 92,
+        "ad_traffic_by_display_type": {
+          "SP": 9882,
+          "SB": 11127,
+          "SBV": 6434,
+          "SOR": 3028
+        }
+      },
+      "parent_estimates": null
+    }
+  ],
+  "prior_sample_missing": [
+    {
+      "asin": "B0H51WSH6W",
+      "brand": "Aloxina",
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 10
+    },
+    {
+      "asin": "B0H2XVYCLK",
+      "brand": "Linvivon",
+      "group": "无线主对照",
+      "type": "无线",
+      "liters": 10
+    }
+  ]
+}
