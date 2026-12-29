@@ -1,0 +1,1425 @@
+{
+  "source": "西柚洞察美国站公开反查关键词，按子体 ASIN 查询",
+  "marketplace": "US",
+  "currency": "USD",
+  "read_date_beijing": "2026-12-29",
+  "child_keyword_period_pacific": [
+    "2026-12-21",
+    "2026-12-27"
+  ],
+  "search_volume_period_pacific": null,
+  "position_observation_period_pacific": [
+    "2026-12-17 02:34",
+    "2026-12-28 23:41"
+  ],
+  "competitor_actual_bids": null,
+  "sample": "18 个竞品子体和本品各查公开流量前 20 词。保留前期跟踪的 19 词，增补本品及竞品关联词 21 个。竞品限词表内广告流量占比大于零的样本。本品单列全部 20 个公开词，含 4 个显示占比为零但可见 SP 位置的词。",
+  "child_observation_counts": {
+    "B0HNNWT13V": 15,
+    "B0G52BXW5H": 7,
+    "B0HJ8GTC7C": 17,
+    "B0H698Z9HC": 8,
+    "B0HJYQ3S2T": 15,
+    "B0HKH3QH13": 10,
+    "B0H4GHHFPD": 4,
+    "B0GVYQC9KB": 0,
+    "B0FH33SX4J": 11,
+    "B0DS2N3T3X": 11,
+    "B0H1W8Z6CY": 0,
+    "B0DXPTTKW2": 0,
+    "B0H94T6RC2": 12,
+    "B0HP94C3LZ": 10,
+    "B0GX5X4BNF": 13,
+    "B0HMWMV2CR": 0,
+    "B0H2CWRK1P": 0,
+    "B0HNN6T4Q4": 15
+  },
+  "notes": [
+    "周搜索量是西柚滚动估算，准确起止日期未知，可能滞后。建议竞价及区间由工具提供，竞品真实出价未知。",
+    "广告流量占比按单个子体在该词下的流量计算，包含多种广告来源。SP 排名与观测时间单独记录，可能早于或晚于词表统计周期。未看到 SP 位置时，两项均留空。",
+    "未列出某子体或词仅表示样本内没有符合筛选条件的记录，无法据此判断是否投放。",
+    "large capacity dog water fountain 本次未在所查公开词表中核到，保留空值。smart water fountain for dogs 没有显示建议价。cordless stainless steel dog water fountain 的搜索量明确显示为 0，不能据此认定没有搜索。",
+    "SP 排名是各词最近可见的广告序位，不等于归因周内固定排名。公开词表的广告流量估算与本品实际投放设置、实际搜索词分开。"
+  ],
+  "terms": [
+    {
+      "term": "dog water fountain",
+      "weekly_search_volume": 51250,
+      "suggested_usd": 1.94,
+      "low_usd": 1.46,
+      "high_usd": 2.47,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 60,
+          "sp_rank": 10,
+          "sp_observed_at_pacific": "2026-12-28 16:01"
+        },
+        {
+          "asin": "B0G52BXW5H",
+          "ad_traffic_share_pct": 57,
+          "sp_rank": 3,
+          "sp_observed_at_pacific": "2026-12-21 22:01"
+        },
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 13,
+          "sp_rank": 13,
+          "sp_observed_at_pacific": "2026-12-27 14:02"
+        },
+        {
+          "asin": "B0H698Z9HC",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 33,
+          "sp_observed_at_pacific": "2026-12-28 21:01"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 63,
+          "sp_rank": 24,
+          "sp_observed_at_pacific": "2026-12-28 11:01"
+        },
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 99,
+          "sp_rank": 24,
+          "sp_observed_at_pacific": "2026-12-28 23:01"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 38,
+          "sp_rank": 1,
+          "sp_observed_at_pacific": "2026-12-28 20:01"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 36,
+          "sp_rank": 9,
+          "sp_observed_at_pacific": "2026-12-28 23:01"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 19,
+          "sp_rank": 16,
+          "sp_observed_at_pacific": "2026-12-28 12:01"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 6,
+          "sp_rank": 31,
+          "sp_observed_at_pacific": "2026-12-27 13:01"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 60,
+          "sp_rank": 5,
+          "sp_observed_at_pacific": "2026-12-28 23:01"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "selene dog water fountain",
+      "weekly_search_volume": 23462,
+      "suggested_usd": 1.62,
+      "low_usd": 1.27,
+      "high_usd": 1.99,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 41,
+          "sp_rank": 6,
+          "sp_observed_at_pacific": "2026-12-28 15:05"
+        },
+        {
+          "asin": "B0G52BXW5H",
+          "ad_traffic_share_pct": 14,
+          "sp_rank": 15,
+          "sp_observed_at_pacific": "2026-12-21 22:05"
+        },
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 33,
+          "sp_rank": 27,
+          "sp_observed_at_pacific": "2026-12-28 15:05"
+        },
+        {
+          "asin": "B0H698Z9HC",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 24,
+          "sp_observed_at_pacific": "2026-12-28 23:05"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 1,
+          "sp_rank": 11,
+          "sp_observed_at_pacific": "2026-12-25 08:05"
+        },
+        {
+          "asin": "B0H4GHHFPD",
+          "ad_traffic_share_pct": 61,
+          "sp_rank": 3,
+          "sp_observed_at_pacific": "2026-12-28 05:05"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 3,
+          "sp_rank": 26,
+          "sp_observed_at_pacific": "2026-12-26 22:05"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 1,
+          "sp_rank": 35,
+          "sp_observed_at_pacific": "2026-12-28 23:05"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 5,
+          "sp_rank": 13,
+          "sp_observed_at_pacific": "2026-12-28 18:05"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 73,
+          "sp_rank": 2,
+          "sp_observed_at_pacific": "2026-12-28 23:05"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 70,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-28 20:05"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 11,
+        "sp_observed_at_pacific": "2026-12-28 17:05"
+      }
+    },
+    {
+      "term": "dog water bowl",
+      "weekly_search_volume": 15399,
+      "suggested_usd": 1.72,
+      "low_usd": 1.3,
+      "high_usd": 2.2,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 98,
+          "sp_rank": 13,
+          "sp_observed_at_pacific": "2026-12-28 12:06"
+        },
+        {
+          "asin": "B0G52BXW5H",
+          "ad_traffic_share_pct": 89,
+          "sp_rank": 27,
+          "sp_observed_at_pacific": "2026-12-22 17:06"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 16,
+          "sp_observed_at_pacific": "2026-12-21 19:08"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 1,
+          "sp_rank": 16,
+          "sp_observed_at_pacific": "2026-12-28 15:06"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 21,
+          "sp_rank": null,
+          "sp_observed_at_pacific": null
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 92,
+          "sp_rank": 9,
+          "sp_observed_at_pacific": "2026-12-28 20:06"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "dog fountain water bowl",
+      "weekly_search_volume": 6699,
+      "suggested_usd": 1.91,
+      "low_usd": 1.53,
+      "high_usd": 2.31,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 58,
+          "sp_rank": 3,
+          "sp_observed_at_pacific": "2026-12-28 16:21"
+        },
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 3,
+          "sp_rank": 32,
+          "sp_observed_at_pacific": "2026-12-28 09:21"
+        },
+        {
+          "asin": "B0H698Z9HC",
+          "ad_traffic_share_pct": 99,
+          "sp_rank": 33,
+          "sp_observed_at_pacific": "2026-12-28 23:21"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 68,
+          "sp_rank": 23,
+          "sp_observed_at_pacific": "2026-12-28 09:21"
+        },
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 11,
+          "sp_observed_at_pacific": "2026-12-28 20:21"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 22,
+          "sp_rank": 33,
+          "sp_observed_at_pacific": "2026-12-28 22:21"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 47,
+          "sp_rank": 1,
+          "sp_observed_at_pacific": "2026-12-28 23:21"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 19,
+          "sp_rank": 27,
+          "sp_observed_at_pacific": "2026-12-28 11:21"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 8,
+          "sp_rank": 2,
+          "sp_observed_at_pacific": "2026-12-25 12:21"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 55,
+          "sp_rank": 11,
+          "sp_observed_at_pacific": "2026-12-28 23:21"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 3,
+        "sp_observed_at_pacific": "2026-12-28 09:21"
+      }
+    },
+    {
+      "term": "pet water fountain",
+      "weekly_search_volume": 14007,
+      "suggested_usd": 1.89,
+      "low_usd": 1.45,
+      "high_usd": 2.44,
+      "child_observations": [
+        {
+          "asin": "B0H698Z9HC",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 8,
+          "sp_observed_at_pacific": "2026-12-28 23:07"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": null,
+          "sp_observed_at_pacific": null
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 41,
+          "sp_rank": 35,
+          "sp_observed_at_pacific": "2026-12-27 17:06"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 52,
+          "sp_rank": 6,
+          "sp_observed_at_pacific": "2026-12-28 23:07"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 12,
+          "sp_rank": 11,
+          "sp_observed_at_pacific": "2026-12-28 02:07"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 3,
+          "sp_rank": null,
+          "sp_observed_at_pacific": null
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 81,
+          "sp_rank": 2,
+          "sp_observed_at_pacific": "2026-12-28 23:07"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 34,
+          "sp_observed_at_pacific": "2026-12-25 11:07"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "vewo dog water fountain",
+      "weekly_search_volume": 9918,
+      "suggested_usd": 2.02,
+      "low_usd": 1.51,
+      "high_usd": 2.48,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 21,
+          "sp_rank": 15,
+          "sp_observed_at_pacific": "2026-12-28 13:17"
+        },
+        {
+          "asin": "B0G52BXW5H",
+          "ad_traffic_share_pct": 1,
+          "sp_rank": 31,
+          "sp_observed_at_pacific": "2026-12-21 20:18"
+        },
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 26,
+          "sp_observed_at_pacific": "2026-12-28 16:17"
+        },
+        {
+          "asin": "B0H698Z9HC",
+          "ad_traffic_share_pct": 97,
+          "sp_rank": 1,
+          "sp_observed_at_pacific": "2026-12-28 23:17"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 40,
+          "sp_rank": 35,
+          "sp_observed_at_pacific": "2026-12-28 05:17"
+        },
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 19,
+          "sp_observed_at_pacific": "2026-12-28 22:17"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 10,
+          "sp_rank": 20,
+          "sp_observed_at_pacific": "2026-12-26 23:17"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 18,
+          "sp_rank": 15,
+          "sp_observed_at_pacific": "2026-12-27 09:17"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 12,
+          "sp_rank": 16,
+          "sp_observed_at_pacific": "2026-12-28 18:17"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 37,
+          "sp_rank": 2,
+          "sp_observed_at_pacific": "2026-12-28 18:17"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 58,
+          "sp_rank": 34,
+          "sp_observed_at_pacific": "2026-12-28 04:17"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 6,
+        "sp_observed_at_pacific": "2026-12-28 17:17"
+      }
+    },
+    {
+      "term": "dog water fountain stainless steel",
+      "weekly_search_volume": 5022,
+      "suggested_usd": 1.95,
+      "low_usd": 1.44,
+      "high_usd": 2.47,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 43,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-28 22:34"
+        },
+        {
+          "asin": "B0G52BXW5H",
+          "ad_traffic_share_pct": 48,
+          "sp_rank": 11,
+          "sp_observed_at_pacific": "2026-12-21 21:39"
+        },
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 44,
+          "sp_rank": 14,
+          "sp_observed_at_pacific": "2026-12-27 14:34"
+        },
+        {
+          "asin": "B0H698Z9HC",
+          "ad_traffic_share_pct": 95,
+          "sp_rank": 30,
+          "sp_observed_at_pacific": "2026-12-28 23:34"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 36,
+          "sp_rank": 7,
+          "sp_observed_at_pacific": "2026-12-24 23:35"
+        },
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 2,
+          "sp_rank": 29,
+          "sp_observed_at_pacific": "2026-12-27 15:35"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 9,
+          "sp_rank": 14,
+          "sp_observed_at_pacific": "2026-12-28 09:35"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 42,
+          "sp_rank": 3,
+          "sp_observed_at_pacific": "2026-12-28 23:34"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 6,
+          "sp_rank": 26,
+          "sp_observed_at_pacific": "2026-12-28 13:35"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 7,
+          "sp_rank": 12,
+          "sp_observed_at_pacific": "2026-12-24 10:35"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 49,
+          "sp_rank": 1,
+          "sp_observed_at_pacific": "2026-12-28 22:34"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 11,
+        "sp_observed_at_pacific": "2026-12-28 17:34"
+      }
+    },
+    {
+      "term": "water fountain for dogs inside",
+      "weekly_search_volume": 7001,
+      "suggested_usd": 2.02,
+      "low_usd": 1.5,
+      "high_usd": 2.5,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 41,
+          "sp_rank": 12,
+          "sp_observed_at_pacific": "2026-12-28 17:19"
+        },
+        {
+          "asin": "B0H698Z9HC",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 14,
+          "sp_observed_at_pacific": "2026-12-28 23:20"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 79,
+          "sp_rank": 17,
+          "sp_observed_at_pacific": "2026-12-28 09:20"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 15,
+          "sp_rank": 17,
+          "sp_observed_at_pacific": "2026-12-28 16:19"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 14,
+          "sp_rank": 14,
+          "sp_observed_at_pacific": "2026-12-28 12:19"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 4,
+          "sp_rank": null,
+          "sp_observed_at_pacific": null
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 73,
+          "sp_rank": 2,
+          "sp_observed_at_pacific": "2026-12-28 22:20"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 27,
+          "sp_observed_at_pacific": "2026-12-26 11:20"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 8,
+        "sp_observed_at_pacific": "2026-12-28 09:20"
+      }
+    },
+    {
+      "term": "stainless steel dog water fountain",
+      "weekly_search_volume": 3970,
+      "suggested_usd": 1.99,
+      "low_usd": 1.43,
+      "high_usd": 2.54,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 74,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-28 22:42"
+        },
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 63,
+          "sp_rank": 10,
+          "sp_observed_at_pacific": "2026-12-28 23:41"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 47,
+          "sp_rank": 33,
+          "sp_observed_at_pacific": "2026-12-28 18:41"
+        },
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 2,
+          "sp_rank": 32,
+          "sp_observed_at_pacific": "2026-12-28 22:42"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 6,
+          "sp_rank": 28,
+          "sp_observed_at_pacific": "2026-12-28 20:41"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 30,
+          "sp_rank": 11,
+          "sp_observed_at_pacific": "2026-12-28 23:41"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 6,
+          "sp_rank": 21,
+          "sp_observed_at_pacific": "2026-12-27 12:41"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 6,
+          "sp_rank": 36,
+          "sp_observed_at_pacific": "2026-12-21 18:58"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 46,
+          "sp_rank": 1,
+          "sp_observed_at_pacific": "2026-12-28 22:42"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 94,
+          "sp_rank": 8,
+          "sp_observed_at_pacific": "2026-12-28 05:41"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 99,
+        "sp_rank": 11,
+        "sp_observed_at_pacific": "2026-12-28 16:41"
+      }
+    },
+    {
+      "term": "large dog water fountain",
+      "weekly_search_volume": 1714,
+      "suggested_usd": 1.82,
+      "low_usd": 1.36,
+      "high_usd": 2.28,
+      "child_observations": [
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 36,
+          "sp_rank": 13,
+          "sp_observed_at_pacific": "2026-12-21 00:54"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 65,
+          "sp_rank": null,
+          "sp_observed_at_pacific": null
+        },
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 93,
+          "sp_rank": 18,
+          "sp_observed_at_pacific": "2026-12-24 00:56"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 18,
+          "sp_rank": 19,
+          "sp_observed_at_pacific": "2026-12-27 00:55"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 31,
+          "sp_rank": 19,
+          "sp_observed_at_pacific": "2026-12-22 00:59"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 53,
+          "sp_rank": 3,
+          "sp_observed_at_pacific": "2026-12-27 00:55"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "dog water fountain for large dogs",
+      "weekly_search_volume": 818,
+      "suggested_usd": 1.95,
+      "low_usd": 1.37,
+      "high_usd": 2.5,
+      "child_observations": [
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 52,
+          "sp_rank": 35,
+          "sp_observed_at_pacific": "2026-12-25 01:51"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "cordless dog water fountain",
+      "weekly_search_volume": 798,
+      "suggested_usd": 1.81,
+      "low_usd": 1.32,
+      "high_usd": 2.2,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 53,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-28 01:39"
+        },
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 34,
+          "sp_rank": 8,
+          "sp_observed_at_pacific": "2026-12-26 01:38"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 37,
+          "sp_rank": 10,
+          "sp_observed_at_pacific": "2026-12-28 01:39"
+        },
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 1,
+          "sp_rank": 32,
+          "sp_observed_at_pacific": "2026-12-24 01:40"
+        },
+        {
+          "asin": "B0H4GHHFPD",
+          "ad_traffic_share_pct": 27,
+          "sp_rank": 2,
+          "sp_observed_at_pacific": "2026-12-26 01:38"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 24,
+          "sp_rank": 11,
+          "sp_observed_at_pacific": "2026-12-27 01:38"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 33,
+          "sp_rank": 9,
+          "sp_observed_at_pacific": "2026-12-28 01:39"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 0,
+        "sp_rank": 7,
+        "sp_observed_at_pacific": "2026-12-28 01:39"
+      }
+    },
+    {
+      "term": "wireless dog water fountain",
+      "weekly_search_volume": 950,
+      "suggested_usd": 1.89,
+      "low_usd": 1.44,
+      "high_usd": 2.35,
+      "child_observations": [
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 44,
+          "sp_rank": 8,
+          "sp_observed_at_pacific": "2026-12-26 01:49"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 17,
+          "sp_rank": 8,
+          "sp_observed_at_pacific": "2026-12-27 01:50"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 64,
+          "sp_rank": 12,
+          "sp_observed_at_pacific": "2026-12-28 01:50"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 0,
+        "sp_rank": 5,
+        "sp_observed_at_pacific": "2026-12-28 01:50"
+      }
+    },
+    {
+      "term": "dog water fountain with filter",
+      "weekly_search_volume": 441,
+      "suggested_usd": 3.16,
+      "low_usd": 2.5,
+      "high_usd": 3.81,
+      "child_observations": [
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 6,
+          "sp_rank": 8,
+          "sp_observed_at_pacific": "2026-12-24 03:06"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "wireless dog fountain",
+      "weekly_search_volume": 333,
+      "suggested_usd": 1.92,
+      "low_usd": 1.45,
+      "high_usd": 2.36,
+      "child_observations": [
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 17,
+          "sp_rank": 25,
+          "sp_observed_at_pacific": "2026-12-27 04:03"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 70,
+        "sp_rank": 7,
+        "sp_observed_at_pacific": "2026-12-28 04:03"
+      }
+    },
+    {
+      "term": "large capacity dog water fountain",
+      "weekly_search_volume": null,
+      "suggested_usd": null,
+      "low_usd": null,
+      "high_usd": null,
+      "child_observations": [],
+      "own_child_observation": null
+    },
+    {
+      "term": "dog water fountain wireless",
+      "weekly_search_volume": 297,
+      "suggested_usd": 1.92,
+      "low_usd": 1.48,
+      "high_usd": 2.39,
+      "child_observations": [
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 4,
+          "sp_rank": 23,
+          "sp_observed_at_pacific": "2026-12-23 04:58"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 0,
+        "sp_rank": 12,
+        "sp_observed_at_pacific": "2026-12-28 04:53"
+      }
+    },
+    {
+      "term": "cordless water fountain for dogs",
+      "weekly_search_volume": 168,
+      "suggested_usd": 1.78,
+      "low_usd": 1.38,
+      "high_usd": 2.25,
+      "child_observations": [
+        {
+          "asin": "B0H4GHHFPD",
+          "ad_traffic_share_pct": 29,
+          "sp_rank": 12,
+          "sp_observed_at_pacific": "2026-12-28 06:56"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 50,
+          "sp_rank": 2,
+          "sp_observed_at_pacific": "2026-12-28 06:56"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 73,
+        "sp_rank": 7,
+        "sp_observed_at_pacific": "2026-12-28 06:56"
+      }
+    },
+    {
+      "term": "wireless water fountain for dogs",
+      "weekly_search_volume": 262,
+      "suggested_usd": 1.72,
+      "low_usd": 1.23,
+      "high_usd": 2.1,
+      "child_observations": [],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 82,
+        "sp_rank": 10,
+        "sp_observed_at_pacific": "2026-12-27 06:00"
+      }
+    },
+    {
+      "term": "doggy spout dog water fountain",
+      "weekly_search_volume": 7498,
+      "suggested_usd": 1.73,
+      "low_usd": 1.32,
+      "high_usd": 2.13,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 54,
+          "sp_rank": 5,
+          "sp_observed_at_pacific": "2026-12-28 16:13"
+        },
+        {
+          "asin": "B0G52BXW5H",
+          "ad_traffic_share_pct": 4,
+          "sp_rank": 15,
+          "sp_observed_at_pacific": "2026-12-21 18:48"
+        },
+        {
+          "asin": "B0H698Z9HC",
+          "ad_traffic_share_pct": 83,
+          "sp_rank": 9,
+          "sp_observed_at_pacific": "2026-12-28 23:13"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 27,
+          "sp_rank": 10,
+          "sp_observed_at_pacific": "2026-12-28 18:13"
+        },
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 76,
+          "sp_rank": 30,
+          "sp_observed_at_pacific": "2026-12-28 22:13"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 10,
+          "sp_rank": 28,
+          "sp_observed_at_pacific": "2026-12-27 13:13"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 1,
+          "sp_rank": 36,
+          "sp_observed_at_pacific": "2026-12-28 22:13"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 25,
+          "sp_rank": 12,
+          "sp_observed_at_pacific": "2026-12-28 13:13"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 58,
+          "sp_rank": 11,
+          "sp_observed_at_pacific": "2026-12-28 22:13"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 6,
+          "sp_observed_at_pacific": "2026-12-27 08:13"
+        }
+      ],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 19,
+        "sp_observed_at_pacific": "2026-12-28 17:13"
+      }
+    },
+    {
+      "term": "fresh flow dog water fountain",
+      "weekly_search_volume": 629,
+      "suggested_usd": 1.62,
+      "low_usd": 1.24,
+      "high_usd": 2.05,
+      "child_observations": [],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 11,
+        "sp_observed_at_pacific": "2026-12-27 03:16"
+      }
+    },
+    {
+      "term": "selene water fountain for dogs",
+      "weekly_search_volume": 436,
+      "suggested_usd": 1.52,
+      "low_usd": 1.19,
+      "high_usd": 1.84,
+      "child_observations": [],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 9,
+        "sp_observed_at_pacific": "2026-12-28 04:15"
+      }
+    },
+    {
+      "term": "selena dog water fountain",
+      "weekly_search_volume": 286,
+      "suggested_usd": 1.76,
+      "low_usd": 1.34,
+      "high_usd": 2.12,
+      "child_observations": [],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 6,
+        "sp_observed_at_pacific": "2026-12-27 05:33"
+      }
+    },
+    {
+      "term": "selene wireless dog water fountain",
+      "weekly_search_volume": 127,
+      "suggested_usd": 1.53,
+      "low_usd": 1.14,
+      "high_usd": 1.94,
+      "child_observations": [],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 73,
+        "sp_rank": 6,
+        "sp_observed_at_pacific": "2026-12-28 07:05"
+      }
+    },
+    {
+      "term": "selene 4l dog water fountain",
+      "weekly_search_volume": 185,
+      "suggested_usd": 1.5,
+      "low_usd": 1.12,
+      "high_usd": 1.88,
+      "child_observations": [],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 10,
+        "sp_observed_at_pacific": "2026-12-27 05:43"
+      }
+    },
+    {
+      "term": "dog water fountain with filtration system",
+      "weekly_search_volume": 275,
+      "suggested_usd": 1.95,
+      "low_usd": 1.45,
+      "high_usd": 2.36,
+      "child_observations": [],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 100,
+        "sp_rank": 8,
+        "sp_observed_at_pacific": "2026-12-27 06:25"
+      }
+    },
+    {
+      "term": "wireless dog water fountain stainless steel",
+      "weekly_search_volume": 146,
+      "suggested_usd": 1.83,
+      "low_usd": 1.46,
+      "high_usd": 2.33,
+      "child_observations": [],
+      "own_child_observation": {
+        "asin": "B0HK7S7TYM",
+        "ad_traffic_share_pct": 0,
+        "sp_rank": 10,
+        "sp_observed_at_pacific": "2026-12-28 07:26"
+      }
+    },
+    {
+      "term": "vewo 11l large dog water fountain",
+      "weekly_search_volume": 8827,
+      "suggested_usd": 2.06,
+      "low_usd": 1.6,
+      "high_usd": 2.5,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 48,
+          "sp_rank": 12,
+          "sp_observed_at_pacific": "2026-12-28 12:20"
+        },
+        {
+          "asin": "B0G52BXW5H",
+          "ad_traffic_share_pct": 61,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-20 23:21"
+        },
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 99,
+          "sp_rank": 15,
+          "sp_observed_at_pacific": "2026-12-28 03:20"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 9,
+          "sp_rank": 12,
+          "sp_observed_at_pacific": "2026-12-28 17:20"
+        },
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 17,
+          "sp_observed_at_pacific": "2026-12-28 21:20"
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 3,
+          "sp_rank": 20,
+          "sp_observed_at_pacific": "2026-12-27 08:19"
+        },
+        {
+          "asin": "B0H94T6RC2",
+          "ad_traffic_share_pct": 26,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-28 18:20"
+        },
+        {
+          "asin": "B0HP94C3LZ",
+          "ad_traffic_share_pct": 43,
+          "sp_rank": 2,
+          "sp_observed_at_pacific": "2026-12-28 19:19"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 48,
+          "sp_rank": 9,
+          "sp_observed_at_pacific": "2026-12-28 15:20"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "doggie spout wireless fountain",
+      "weekly_search_volume": 611,
+      "suggested_usd": 1.64,
+      "low_usd": 1.16,
+      "high_usd": 2.08,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 58,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-28 01:29"
+        },
+        {
+          "asin": "B0FH33SX4J",
+          "ad_traffic_share_pct": 41,
+          "sp_rank": 9,
+          "sp_observed_at_pacific": "2026-12-27 01:29"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-27 01:29"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "doggyspout wireless fountain",
+      "weekly_search_volume": 640,
+      "suggested_usd": 1.88,
+      "low_usd": 1.48,
+      "high_usd": 2.27,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 53,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-28 01:29"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "filtered dog water fountain",
+      "weekly_search_volume": 1127,
+      "suggested_usd": 2.25,
+      "low_usd": 1.63,
+      "high_usd": 2.87,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 53,
+          "sp_rank": 7,
+          "sp_observed_at_pacific": "2026-12-27 01:29"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 40,
+          "sp_rank": null,
+          "sp_observed_at_pacific": null
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "dog water bowl fountain",
+      "weekly_search_volume": 1930,
+      "suggested_usd": 1.9,
+      "low_usd": 1.46,
+      "high_usd": 2.37,
+      "child_observations": [
+        {
+          "asin": "B0HNNWT13V",
+          "ad_traffic_share_pct": 76,
+          "sp_rank": 21,
+          "sp_observed_at_pacific": "2026-12-21 01:02"
+        },
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 83,
+          "sp_rank": 15,
+          "sp_observed_at_pacific": "2026-12-22 00:56"
+        },
+        {
+          "asin": "B0HJYQ3S2T",
+          "ad_traffic_share_pct": 70,
+          "sp_rank": null,
+          "sp_observed_at_pacific": null
+        },
+        {
+          "asin": "B0DS2N3T3X",
+          "ad_traffic_share_pct": 27,
+          "sp_rank": null,
+          "sp_observed_at_pacific": null
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "water fountain for dogs",
+      "weekly_search_volume": 1382,
+      "suggested_usd": 1.79,
+      "low_usd": 1.35,
+      "high_usd": 2.25,
+      "child_observations": [
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 69,
+          "sp_rank": 34,
+          "sp_observed_at_pacific": "2026-12-25 01:00"
+        },
+        {
+          "asin": "B0GX5X4BNF",
+          "ad_traffic_share_pct": 50,
+          "sp_rank": 22,
+          "sp_observed_at_pacific": "2026-12-28 01:00"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 31,
+          "sp_observed_at_pacific": "2026-12-25 01:00"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "dog fountain stainless steel",
+      "weekly_search_volume": 1324,
+      "suggested_usd": 1.85,
+      "low_usd": 1.32,
+      "high_usd": 2.35,
+      "child_observations": [
+        {
+          "asin": "B0HJ8GTC7C",
+          "ad_traffic_share_pct": 52,
+          "sp_rank": 31,
+          "sp_observed_at_pacific": "2026-12-25 01:15"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "smart water fountain for dogs",
+      "weekly_search_volume": 96,
+      "suggested_usd": null,
+      "low_usd": null,
+      "high_usd": null,
+      "child_observations": [
+        {
+          "asin": "B0HKH3QH13",
+          "ad_traffic_share_pct": 4,
+          "sp_rank": 10,
+          "sp_observed_at_pacific": "2026-12-27 08:21"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "dog water fountain cordless",
+      "weekly_search_volume": 391,
+      "suggested_usd": 1.75,
+      "low_usd": 1.3,
+      "high_usd": 2.1,
+      "child_observations": [
+        {
+          "asin": "B0H4GHHFPD",
+          "ad_traffic_share_pct": 19,
+          "sp_rank": 36,
+          "sp_observed_at_pacific": "2026-12-27 04:04"
+        },
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 65,
+          "sp_rank": 4,
+          "sp_observed_at_pacific": "2026-12-27 04:04"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "pet water fountain stainless steel",
+      "weekly_search_volume": 953,
+      "suggested_usd": 1.57,
+      "low_usd": 1.24,
+      "high_usd": 1.95,
+      "child_observations": [
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 33,
+          "sp_observed_at_pacific": "2026-12-24 01:26"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "stainless steel pet water fountain",
+      "weekly_search_volume": 871,
+      "suggested_usd": 1.7,
+      "low_usd": 1.23,
+      "high_usd": 2.08,
+      "child_observations": [
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": null,
+          "sp_observed_at_pacific": null
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "cordless stainless steel dog water fountain",
+      "weekly_search_volume": 0,
+      "suggested_usd": 1.83,
+      "low_usd": 1.4,
+      "high_usd": 2.23,
+      "child_observations": [
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 61,
+          "sp_rank": 9,
+          "sp_observed_at_pacific": "2026-12-26 09:29"
+        }
+      ],
+      "own_child_observation": null
+    },
+    {
+      "term": "stainless steel water fountain for dogs",
+      "weekly_search_volume": 839,
+      "suggested_usd": 1.85,
+      "low_usd": 1.3,
+      "high_usd": 2.32,
+      "child_observations": [
+        {
+          "asin": "B0HNN6T4Q4",
+          "ad_traffic_share_pct": 100,
+          "sp_rank": 9,
+          "sp_observed_at_pacific": "2026-12-17 02:34"
+        }
+      ],
+      "own_child_observation": null
+    }
+  ]
+}
